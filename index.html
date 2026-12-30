@@ -1,0 +1,2127 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>WhatsApp IRL - 1,080+ מדבקות מונפשות</title>
+    <!-- PWA: התקנה כאפליקציה בטלפון -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#008069">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="icon.svg">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: rich Hebrew & English display/editorial/handwritten palette -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Assistant:wght@400;600;700;800&family=Bangers&family=Frank+Ruhl+Libre:wght@700;900&family=Fredoka:wght@600;700&family=Heebo:wght@400;700;900&family=Pacifico&family=Playfair+Display:ital,wght@0,700;1,700;1,900&family=Righteous&family=Rubik:ital,wght@0,600;0,800;0,900;1,700&family=Space+Grotesk:wght@700&family=Suez+One&family=Varela+Round&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Heebo', 'Assistant', 'system-ui', 'sans-serif'],
+                        display: ['Fredoka', 'Rubik', 'Heebo', 'sans-serif'],
+                        rubik: ['Rubik', 'Heebo', 'sans-serif']
+                    },
+                    colors: {
+                        wa: {
+                            dark: '#0b141a',
+                            teal: '#008069',
+                            tealDark: '#005c4b',
+                            green: '#25d366',
+                            mint: '#d9fdd3',
+                            cream: '#efeae2',
+                            panel: '#f0f2f5'
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        /* רקע בסגנון ווצאפ עדין */
+        body {
+            font-family: 'Heebo', 'Assistant', sans-serif;
+            background-color: #efeae2;
+            background-image: radial-gradient(rgba(11, 20, 26, 0.045) 1.25px, transparent 1.25px),
+                              radial-gradient(rgba(0, 128, 105, 0.04) 1.25px, #efeae2 1.25px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+            color: #111b21;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* הסתרת סרגל גלילה בשורות צ׳יפים */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* glassmorphism עדין לכותרת */
+        .glass-header {
+            background: rgba(0, 92, 75, 0.94);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        /* מדבקת "רק כיתוב" קלאסית עם קו מתאר לבן עבה */
+        .sticker-text-outline {
+            font-family: 'Fredoka', 'Rubik', 'Heebo', sans-serif;
+            paint-order: stroke fill;
+            -webkit-text-stroke: 8px #ffffff;
+            text-shadow: 0 6px 14px rgba(15, 23, 42, 0.18), 0 2px 3px rgba(15, 23, 42, 0.12);
+            line-height: 1.15;
+        }
+        .sticker-text-outline-lg {
+            -webkit-text-stroke: 14px #ffffff;
+            text-shadow: 0 12px 26px rgba(0, 0, 0, 0.35), 0 4px 8px rgba(0, 0, 0, 0.25);
+        }
+        .sticker-text-no-outline {
+            font-family: 'Fredoka', 'Rubik', 'Heebo', sans-serif;
+            text-shadow: 0 4px 10px rgba(15, 23, 42, 0.15);
+            line-height: 1.15;
+        }
+
+        /* מדבקת SVG קלאסית עם קו מתאר לבן עבה וצל של סטיקר אמיתי */
+        .diecut-svg-wrap {
+            filter: drop-shadow(0 0 0 #fff) drop-shadow(0 8px 16px rgba(15, 23, 42, 0.18));
+        }
+        .diecut-svg-outline {
+            filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(2px 2px 0 #fff) drop-shadow(-2px -2px 0 #fff) drop-shadow(0 9px 18px rgba(15, 23, 42, 0.24));
+        }
+        .diecut-svg-wrap svg {
+            width: 100%;
+            height: 100%;
+            overflow: visible;
+        }
+
+        /* 12 סגנונות טיפוגרפיה מתקדמים למדבקות "רק כיתוב" */
+        .txt-style-double {
+            paint-order: stroke fill;
+            -webkit-text-stroke: 10px #ffffff;
+            text-shadow: 0 3px 0 rgba(15, 23, 42, 0.2), 0 8px 18px rgba(15, 23, 42, 0.22);
+        }
+        .txt-style-double-lg {
+            -webkit-text-stroke: 16px #ffffff;
+        }
+        .txt-style-3d {
+            paint-order: stroke fill;
+            -webkit-text-stroke: 4px #0f172a;
+            text-shadow: 2px 2px 0 #0f172a, 4px 4px 0 #0f172a, 6px 6px 0 rgba(15, 23, 42, 0.28);
+        }
+        .txt-style-metallic {
+            background-image: linear-gradient(135deg, #f472b6 0%, #c084fc 28%, #38bdf8 58%, #facc15 88%, #fb7185 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent !important;
+            filter: drop-shadow(0 2px 0 #ffffff) drop-shadow(0 -2px 0 #ffffff) drop-shadow(2px 0 0 #ffffff) drop-shadow(-2px 0 0 #ffffff) drop-shadow(0 6px 12px rgba(15, 23, 42, 0.22));
+        }
+        .txt-style-ribbon {
+            position: relative;
+            box-shadow: 0 6px 0 rgba(15, 23, 42, 0.22), 0 12px 20px rgba(15, 23, 42, 0.16);
+        }
+        .txt-style-tape {
+            box-shadow: 0 8px 18px rgba(15, 23, 42, 0.15);
+            border: 2px dashed rgba(15, 23, 42, 0.18);
+        }
+        .txt-style-neon-pill {
+            background: #0b1020;
+            box-shadow: 0 0 18px rgba(34, 211, 238, 0.4), inset 0 0 12px rgba(236, 72, 153, 0.25), 0 6px 14px rgba(0,0,0,0.35);
+            border: 2px solid #22d3ee;
+        }
+        .txt-style-swiss {
+            box-shadow: 5px 5px 0 #0f172a;
+        }
+
+        /* כרטיסי מדבקות בגריד */
+        .sticker-slot {
+            transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease;
+        }
+        .sticker-slot:hover {
+            transform: translateY(-3px) scale(1.015);
+        }
+        .sticker-slot:active {
+            transform: scale(0.96);
+        }
+
+        /* עיצובים מיוחדים ל-14 תבניות GIF */
+        .y2k-holo {
+            background: linear-gradient(135deg, #f472b6 0%, #c084fc 30%, #38bdf8 68%, #6ee7b7 100%);
+            box-shadow: 0 10px 24px rgba(192, 132, 252, 0.32), inset 0 2px 8px rgba(255, 255, 255, 0.85);
+        }
+        .badge3d-card {
+            box-shadow: 0 6px 0 #0f172a, 0 14px 22px rgba(15, 23, 42, 0.22);
+        }
+        .polaroid-card {
+            box-shadow: 0 10px 22px rgba(15, 23, 42, 0.16);
+        }
+        .caution-tape {
+            background: repeating-linear-gradient(
+                -45deg,
+                #facc15,
+                #facc15 10px,
+                #111827 10px,
+                #111827 20px
+            );
+        }
+        .neon-card {
+            background: #0b1020;
+            box-shadow: 0 0 20px rgba(34, 211, 238, 0.3), inset 0 0 18px rgba(236, 72, 153, 0.18);
+        }
+        .neon-text {
+            text-shadow: 0 0 10px currentColor, 0 0 22px currentColor;
+        }
+        .receipt-card {
+            background: #fffdf7;
+            background-image: linear-gradient(135deg, #fffdf7 25%, transparent 25%),
+                              linear-gradient(225deg, #fffdf7 25%, transparent 25%);
+            box-shadow: 0 8px 18px rgba(15, 23, 42, 0.14);
+        }
+        .ltr-isolate {
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+        .gif-chip {
+            background: rgba(17, 27, 33, 0.82);
+            color: #25d366;
+            font-size: 9px;
+            font-weight: 900;
+            letter-spacing: 0.04em;
+            padding: 2px 6px;
+            border-radius: 999px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        /* אנימציות CSS חיות בסגנון GIF */
+        @keyframes anim-bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-7px); }
+        }
+        @keyframes anim-wobble {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(-4deg); }
+            75% { transform: rotate(4deg); }
+        }
+        @keyframes anim-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.07); }
+        }
+        @keyframes anim-shake {
+            0%, 100% { transform: translateX(0); }
+            20% { transform: translateX(-3px); }
+            40% { transform: translateX(3px); }
+            60% { transform: translateX(-2px); }
+            80% { transform: translateX(2px); }
+        }
+        @keyframes anim-stamp {
+            0%, 100% { transform: scale(1) rotate(-3deg); }
+            50% { transform: scale(1.09) rotate(1deg); }
+        }
+        @keyframes anim-float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-5px) rotate(1.5deg); }
+        }
+        @keyframes anim-flash {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.72; }
+        }
+        @keyframes anim-glitch {
+            0%, 90%, 100% { transform: translate(0, 0); }
+            92% { transform: translate(-2px, 1px); }
+            94% { transform: translate(2px, -1px); }
+            96% { transform: translate(-1px, -1px); }
+            98% { transform: translate(1px, 1px); }
+        }
+
+        .anim-bounce { animation: anim-bounce 1.8s ease-in-out infinite; }
+        .anim-wobble { animation: anim-wobble 2.2s ease-in-out infinite; }
+        .anim-pulse  { animation: anim-pulse 1.9s ease-in-out infinite; }
+        .anim-shake  { animation: anim-shake 2.4s ease-in-out infinite; }
+        .anim-stamp  { animation: anim-stamp 2.0s ease-in-out infinite; }
+        .anim-float  { animation: anim-float 2.6s ease-in-out infinite; }
+        .anim-flash  { animation: anim-flash 1.6s ease-in-out infinite; }
+        .anim-glitch { animation: anim-glitch 2.8s steps(1) infinite; }
+
+        /* כניסה למודאלים */
+        @keyframes modalPop {
+            from { opacity: 0; transform: scale(0.92) translateY(10px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .modal-pop {
+            animation: modalPop 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- כותרת עליונה דביקה בסגנון WhatsApp מודרני -->
+    <header class="sticky top-0 z-40 shadow-md">
+        <div class="glass-header text-white border-b border-emerald-400/20">
+            <div class="max-w-7xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="w-10 h-10 rounded-2xl bg-[#25d366] text-[#0b141a] flex items-center justify-center shadow-inner shrink-0 font-black text-xl">
+                        W
+                    </div>
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-2">
+                            <h1 class="font-display font-bold text-lg sm:text-xl leading-none truncate">WhatsApp IRL</h1>
+                            <span class="bg-[#25d366]/20 text-[#a7f3d0] border border-[#25d366]/40 text-[10px] font-black px-2 py-0.5 rounded-full shrink-0">BETA 4.0</span>
+                        </div>
+                        <p id="totalCountLabel" class="text-[11px] sm:text-xs text-emerald-100/85 truncate mt-0.5">טוען מאגר מדבקות...</p>
+                    </div>
+                </div>
+
+                <!-- כפתורי פעולה ראשיים -->
+                <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                    <button id="installBtn" type="button" onclick="installPWA()" class="hidden bg-white text-[#008069] hover:bg-emerald-50 active:scale-95 transition px-3 py-2 rounded-full text-xs sm:text-sm font-black items-center gap-1.5 shadow-md" title="התקן כאפליקציה">
+                        <span>📲</span>
+                        <span class="hidden sm:inline">התקן</span>
+                    </button>
+                    <button type="button" onclick="openRandomSticker()" class="bg-white/15 hover:bg-white/25 active:scale-95 transition text-white px-3 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5 border border-white/15 shadow-sm" title="מדבקה אקראית">
+                        <span>🎲</span>
+                        <span class="hidden sm:inline">הפתע אותי</span>
+                    </button>
+                    <button type="button" onclick="openCreator()" class="bg-[#25d366] hover:bg-[#1ebd5b] active:scale-95 transition text-[#0b141a] px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-black flex items-center gap-1.5 shadow-md">
+                        <span>🎨</span>
+                        <span>צור מדבקה</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- שורת חיפוש מהירה -->
+            <div class="max-w-7xl mx-auto px-3 sm:px-5 pb-3">
+                <div class="relative flex items-center">
+                    <span class="absolute right-3.5 text-gray-400 pointer-events-none text-sm">🔍</span>
+                    <input
+                        id="searchInput"
+                        type="text"
+                        oninput="handleSearch(this.value)"
+                        placeholder="חפשי מדבקה, דמות, ביטוי באנגלית או Hebrish..."
+                        class="w-full pr-10 pl-10 py-2.5 rounded-2xl bg-white text-[#111b21] placeholder-gray-400 text-sm font-medium shadow-inner focus:outline-none focus:ring-2 focus:ring-[#25d366]"
+                    >
+                    <button
+                        id="clearSearchBtn"
+                        type="button"
+                        onclick="clearSearch()"
+                        class="hidden absolute left-3 w-6 h-6 rounded-full bg-gray-200 hover:bg-gray-300 text-gray-600 text-xs font-bold flex items-center justify-center"
+                        aria-label="נקה חיפוש"
+                    >✕</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- שורת סינון כפולה: סוג מדבקה + שפה -->
+        <nav class="bg-white/95 backdrop-blur-md border-b border-gray-200/90 shadow-sm">
+            <div class="max-w-7xl mx-auto px-3 sm:px-5 pt-2.5 pb-1.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="filterChips"></div>
+            <div class="max-w-7xl mx-auto px-3 sm:px-5 pb-2.5 pt-1.5 flex items-center justify-between gap-2 border-t border-gray-100">
+                <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="langChips"></div>
+                <span id="visibleCountBadge" class="text-[11px] font-bold text-gray-500 bg-gray-100 px-2.5 py-1 rounded-full shrink-0 whitespace-nowrap">0 תוצאות</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- תוכן ראשי: גריד מדבקות רספונסיבי -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-5 py-5 sm:py-6">
+        <div id="stickerGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3 sm:gap-4"></div>
+
+        <!-- מצב ריק -->
+        <div id="emptyState" class="hidden flex-col items-center justify-center text-center py-16 px-4 bg-white/80 rounded-3xl border border-gray-200 shadow-sm mt-4">
+            <div class="text-5xl mb-3">🕵️</div>
+            <h2 class="font-display font-bold text-xl text-gray-800 mb-1">לא נמצאו מדבקות מתאימות</h2>
+            <p class="text-sm text-gray-500 mb-4">נסי לשנות מילת חיפוש, שפה או לעבור ללשונית "הכול"</p>
+            <button type="button" onclick="resetFilters()" class="bg-[#008069] hover:bg-[#006e5a] text-white font-bold px-5 py-2.5 rounded-full text-sm shadow transition">
+                הצג את כל המדבקות
+            </button>
+        </div>
+
+        <!-- כפתור טען עוד -->
+        <div id="loadMoreWrap" class="hidden justify-center mt-8 mb-4">
+            <button
+                type="button"
+                onclick="loadMoreStickers()"
+                class="bg-white hover:bg-emerald-50 active:scale-95 transition border-2 border-[#008069]/30 text-[#008069] font-black px-8 py-3 rounded-full shadow-md flex items-center gap-2 text-sm sm:text-base"
+            >
+                <span>➕</span>
+                <span id="loadMoreText">טען עוד מדבקות</span>
+            </button>
+        </div>
+    </main>
+
+    <!-- פוטר קצר -->
+    <footer class="bg-white/70 border-t border-gray-200/80 py-3 px-4 text-center text-xs text-gray-500">
+        WhatsApp IRL Studio • לחצי על כל מדבקה להצגה על מסך מלא במציאות או להורדת PNG שקוף (512×512) לווצאפ
+    </footer>
+
+    <!-- הודעת טוסט -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[120] hidden bg-[#0b141a] text-white px-5 py-2.5 rounded-full shadow-xl text-xs sm:text-sm font-bold border border-emerald-400/30"></div>
+
+    <!-- מודאל מסך מלא להצגת המדבקה במציאות וייצוא לווצאפ -->
+    <div id="modal" class="fixed inset-0 z-[100] hidden bg-[#0b141a]/95 backdrop-blur-md flex-col items-center justify-center p-4 sm:p-6">
+        <button type="button" onclick="closeModal()" class="absolute top-4 left-4 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-xl font-bold flex items-center justify-center transition" aria-label="סגור">✕</button>
+
+        <div id="modalBadge" class="absolute top-5 right-4 bg-white/10 text-emerald-200 text-[11px] font-bold px-3 py-1 rounded-full border border-white/10"></div>
+
+        <div class="modal-pop w-full max-w-md flex flex-col items-center">
+            <!-- תצוגת המדבקה הגדולה -->
+            <div id="modalStage" class="w-full max-w-[340px] flex items-center justify-center cursor-pointer" onclick="closeModal()"></div>
+
+            <p id="modalCaption" class="text-white/90 font-bold text-sm mt-4 text-center"></p>
+
+            <!-- כפתורי פעולה וייצוא -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 mt-5 w-full">
+                <button type="button" onclick="downloadStickerForWhatsApp()" class="flex-1 min-w-[180px] bg-[#008069] hover:bg-[#006e5a] active:scale-95 transition text-white font-black px-4 py-3 rounded-2xl shadow-lg flex items-center justify-center gap-1.5 text-sm border border-emerald-400/30">
+                    <span>📥</span> הורד לווצאפ (512×512)
+                </button>
+                <button type="button" onclick="shareStickerToWhatsApp()" class="flex-1 min-w-[140px] bg-[#25d366] hover:bg-[#1ebd5b] active:scale-95 transition text-[#0b141a] font-black px-4 py-3 rounded-2xl shadow-lg flex items-center justify-center gap-1.5 text-sm">
+                    <span>📲</span> שלח לווצאפ
+                </button>
+            </div>
+            <div class="flex items-center justify-center gap-2 mt-2.5 w-full">
+                <button type="button" id="modalFavBtn" onclick="toggleCurrentModalFav()" class="flex-1 bg-white/10 hover:bg-white/20 text-white font-bold py-2 rounded-xl text-xs transition border border-white/10">
+                    ⭐ הוסף למועדפים
+                </button>
+                <button type="button" onclick="openRandomSticker()" class="flex-1 bg-white/10 hover:bg-white/20 text-white font-bold py-2 rounded-xl text-xs transition border border-white/10">
+                    🎲 מדבקה אחרת
+                </button>
+                <button type="button" id="modalDeleteBtn" onclick="deleteCurrentCustomSticker()" class="hidden bg-red-500/20 hover:bg-red-500/35 text-red-200 font-bold px-3 py-2 rounded-xl text-xs transition border border-red-400/30">
+                    🗑️ מחק
+                </button>
+            </div>
+            <p class="text-[11px] text-emerald-200/75 mt-3 text-center">טיפ לייבוא: היכנסי לצ׳אט בווצאפ ← מדבקות ← צור ← בחרי את קובץ ה-PNG שהורדת</p>
+        </div>
+    </div>
+
+    <!-- מודאל סטודיו ליצירת מדבקות אישיות -->
+    <div id="creatorModal" class="fixed inset-0 z-[105] hidden bg-[#0b141a]/80 backdrop-blur-sm items-center justify-center p-3 sm:p-5 overflow-y-auto">
+        <div class="modal-pop bg-white w-full max-w-2xl rounded-3xl shadow-2xl overflow-hidden my-auto border border-gray-200">
+            <!-- כותרת הסטודיו -->
+            <div class="bg-[#005c4b] text-white px-5 py-4 flex items-center justify-between">
+                <div>
+                    <h2 class="font-display font-bold text-lg sm:text-xl flex items-center gap-2">🎨 סטודיו ליצירת מדבקה אישית</h2>
+                    <p class="text-[11px] text-emerald-100/85">המדבקה נשמרת אוטומטית בלשונית "שלי" ותומכת בייצוא לווצאפ</p>
+                </div>
+                <button type="button" onclick="closeCreator()" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center font-bold">✕</button>
+            </div>
+
+            <div class="p-4 sm:p-6 grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- עמודת תצוגה מקדימה חיה -->
+                <div class="flex flex-col items-center justify-center bg-[#efeae2] rounded-2xl p-5 border border-gray-200 relative min-h-[240px]">
+                    <span class="absolute top-2.5 right-3 text-[10px] font-bold text-gray-500 bg-white/80 px-2 py-0.5 rounded-full">תצוגה מקדימה חיה</span>
+                    <div id="creatorPreview" class="w-full max-w-[210px] flex items-center justify-center mt-2"></div>
+                    <button type="button" onclick="randomizeCreator()" class="mt-4 bg-white hover:bg-gray-50 text-gray-700 border border-gray-300 font-bold px-3.5 py-1.5 rounded-full text-xs shadow-sm flex items-center gap-1.5 transition active:scale-95">
+                        <span>🎲</span> הגרל עיצוב אקראי
+                    </button>
+                </div>
+
+                <!-- עמודת פקדים -->
+                <div class="space-y-3.5">
+                    <!-- בורר מצב -->
+                    <div class="grid grid-cols-3 gap-1.5 bg-gray-100 p-1 rounded-xl">
+                        <button type="button" data-mode="character" onclick="setCreatorMode('character')" class="creator-mode-btn py-1.5 rounded-lg text-xs font-bold transition bg-white text-[#008069] shadow-sm">🐱 דמות SVG</button>
+                        <button type="button" data-mode="text_only" onclick="setCreatorMode('text_only')" class="creator-mode-btn py-1.5 rounded-lg text-xs font-bold transition text-gray-600">✍️ רק כיתוב</button>
+                        <button type="button" data-mode="gif" onclick="setCreatorMode('gif')" class="creator-mode-btn py-1.5 rounded-lg text-xs font-bold transition text-gray-600">🎬 כרטיס GIF</button>
+                    </div>
+
+                    <!-- פקדי דמות -->
+                    <div id="creatorCharFields" class="space-y-2.5">
+                        <div class="grid grid-cols-2 gap-2">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 mb-1">סוג דמות</label>
+                                <select id="customSpecies" onchange="updateCreatorPreview()" class="w-full px-3 py-2 rounded-xl border border-gray-300 text-xs bg-white font-medium"></select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 mb-1">הבעת פנים</label>
+                                <select id="customMood" onchange="updateCreatorPreview()" class="w-full px-3 py-2 rounded-xl border border-gray-300 text-xs bg-white font-medium"></select>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 mb-1">אביזר</label>
+                                <select id="customAccessory" onchange="updateCreatorPreview()" class="w-full px-3 py-2 rounded-xl border border-gray-300 text-xs bg-white font-medium"></select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 mb-1">צבע</label>
+                                <select id="customCharColor" onchange="updateCreatorPreview()" class="w-full px-3 py-2 rounded-xl border border-gray-300 text-xs bg-white font-medium"></select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- פקדי טקסט / GIF -->
+                    <div id="creatorTextFields" class="hidden space-y-2.5">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 mb-1">טקסט המדבקה</label>
+                            <input id="customText" type="text" oninput="updateCreatorPreview()" value="אני על זה (לא)" placeholder="למשל: Plot twist!" class="w-full px-3 py-2 rounded-xl border border-gray-300 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#008069]">
+                        </div>
+                        <div id="creatorGifOnlyFields" class="hidden grid grid-cols-2 gap-2">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 mb-1">אייקון</label>
+                                <input id="customIcon" type="text" oninput="updateCreatorPreview()" value="🔥" class="w-full px-3 py-2 rounded-xl border border-gray-300 text-sm text-center">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 mb-1">תבנית כרטיס</label>
+                                <select id="customTemplate" onchange="updateCreatorPreview()" class="w-full px-3 py-2 rounded-xl border border-gray-300 text-xs bg-white font-medium">
+                                    <option value="y2k">Y2K הולוגרפי</option>
+                                    <option value="polaroid">פולארויד וינטג׳</option>
+                                    <option value="chatbubble">בועת צ׳אט</option>
+                                    <option value="badge3d">תג תלת-ממד (3D)</option>
+                                    <option value="minimal">מינימליסטי</option>
+                                    <option value="meter">מד סוללה/אחוזים</option>
+                                    <option value="stamp">חותמת</option>
+                                    <option value="news">מבזק חדשות</option>
+                                    <option value="terminal">שגיאת מערכת</option>
+                                    <option value="neon">שלט ניאון</option>
+                                    <option value="comic">בועת קומיקס</option>
+                                    <option value="warning">סרט אזהרה</option>
+                                    <option value="battery">מד סוללה</option>
+                                    <option value="receipt">קבלה מודפסת</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div id="creatorTextColorWrap">
+                                <label class="block text-xs font-bold text-gray-700 mb-1">צבע טקסט</label>
+                                <input id="customTextColor" type="color" value="#e11d48" oninput="updateCreatorPreview()" class="w-full h-9 rounded-xl border border-gray-300 cursor-pointer">
+                            </div>
+                            <div id="creatorFontWrap">
+                                <label class="block text-xs font-bold text-gray-700 mb-1">פונט</label>
+                                <select id="customFont" onchange="updateCreatorPreview()" class="w-full px-2.5 py-2 rounded-xl border border-gray-300 text-xs bg-white font-medium"></select>
+                            </div>
+                            <div id="creatorThemeWrap" class="hidden">
+                                <label class="block text-xs font-bold text-gray-700 mb-1">פלטת צבעים</label>
+                                <select id="customTheme" onchange="updateCreatorPreview()" class="w-full px-3 py-2 rounded-xl border border-gray-300 text-xs bg-white font-medium"></select>
+                            </div>
+                        </div>
+                        <div id="creatorTextStyleWrap">
+                            <label class="block text-xs font-bold text-gray-700 mb-1">סגנון עיצוב וטיפוגרפיה</label>
+                            <select id="customTextStyle" onchange="updateCreatorPreview()" class="w-full px-3 py-2 rounded-xl border border-gray-300 text-xs bg-white font-medium"></select>
+                        </div>
+                    </div>
+
+                    <!-- אנימציה וקו מתאר -->
+                    <div class="grid grid-cols-2 gap-2 items-end">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 mb-1">אנימציה</label>
+                            <select id="customAnim" onchange="updateCreatorPreview()" class="w-full px-3 py-2 rounded-xl border border-gray-300 text-xs bg-white font-medium">
+                                <option value="bounce">קפיצה (Bounce)</option>
+                                <option value="wobble">נדנוד (Wobble)</option>
+                                <option value="pulse">פעימה (Pulse)</option>
+                                <option value="shake">רעידה (Shake)</option>
+                                <option value="stamp">חותמת (Stamp)</option>
+                                <option value="float">ריחוף (Float)</option>
+                                <option value="flash">הבהוב (Flash)</option>
+                                <option value="glitch">גליץ׳ (Glitch)</option>
+                            </select>
+                        </div>
+                        <label class="flex items-center gap-2 bg-gray-50 border border-gray-200 rounded-xl px-3 py-2 cursor-pointer text-xs font-bold text-gray-700">
+                            <input id="customWhiteOutline" type="checkbox" checked onchange="updateCreatorPreview()" class="accent-[#008069] w-4 h-4">
+                            קו מתאר לבן
+                        </label>
+                    </div>
+
+                    <button type="button" onclick="saveCustomSticker()" class="w-full bg-[#008069] hover:bg-[#006e5a] active:scale-[0.98] transition text-white font-black py-3 rounded-2xl shadow-md text-sm flex items-center justify-center gap-2">
+                        <span>💾</span> שמור מדבקה לאוסף שלי
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* =========================================================
+           קבועים, קטגוריות, פלטות צבעים ומאגר התוכן (1,080+ מדבקות)
+           ========================================================= */
+        const FILTER_CHIPS = [
+            { id: 'all', name: 'הכול', icon: '✨' },
+            { id: 'character', name: 'דמויות בלי כיתוב', icon: '🐱' },
+            { id: 'text_only', name: 'רק כיתוב', icon: '✍️' },
+            { id: 'gif', name: 'סגנון GIF / מעוצב', icon: '🎬' },
+            { id: 'mine', name: 'שלי', icon: '🎨' },
+            { id: 'favorites', name: 'מועדפים ⭐', icon: '' }
+        ];
+
+        const LANG_CHIPS = [
+            { id: 'all', name: 'כל השפות', icon: '🌍' },
+            { id: 'he', name: 'עברית', icon: '🇮🇱' },
+            { id: 'en', name: 'English', icon: '🇬🇧' },
+            { id: 'hebrish', name: 'Hebrish', icon: '💬' }
+        ];
+
+        const TEMPLATES = [
+            'y2k', 'polaroid', 'chatbubble', 'badge3d', 'minimal', 'meter',
+            'stamp', 'news', 'terminal', 'neon', 'comic', 'warning', 'battery', 'receipt'
+        ];
+
+        const ANIMS = ['bounce', 'wobble', 'pulse', 'shake', 'stamp', 'float', 'flash', 'glitch'];
+
+        const THEMES = {
+            whatsapp: { name: 'ווצאפ ירוק', bg: 'bg-emerald-50', text: 'text-emerald-950', border: 'border-emerald-500', accent: 'bg-emerald-600 text-white', hexBg: '#ecfdf5', hexText: '#022c22', hexBorder: '#10b981' },
+            coral:    { name: 'קורל דרמטי', bg: 'bg-rose-50', text: 'text-rose-950', border: 'border-rose-500', accent: 'bg-rose-600 text-white', hexBg: '#fff1f2', hexText: '#4c0519', hexBorder: '#f43f5e' },
+            amber:    { name: 'ענבר אזהרה', bg: 'bg-amber-50', text: 'text-amber-950', border: 'border-amber-500', accent: 'bg-amber-500 text-black', hexBg: '#fffbeb', hexText: '#451a03', hexBorder: '#f59e0b' },
+            sky:      { name: 'תכלת שמיים', bg: 'bg-sky-50', text: 'text-sky-950', border: 'border-sky-500', accent: 'bg-sky-600 text-white', hexBg: '#f0f9ff', hexText: '#082f49', hexBorder: '#0ea5e9' },
+            violet:   { name: 'סגול פופ', bg: 'bg-violet-50', text: 'text-violet-950', border: 'border-violet-500', accent: 'bg-violet-600 text-white', hexBg: '#f5f3ff', hexText: '#2e1065', hexBorder: '#8b5cf6' },
+            slate:    { name: 'לילה כהה', bg: 'bg-slate-900', text: 'text-white', border: 'border-slate-600', accent: 'bg-emerald-400 text-slate-950', hexBg: '#0f172a', hexText: '#ffffff', hexBorder: '#475569' }
+        };
+        const THEME_KEYS = Object.keys(THEMES);
+
+        // 30 דמויות וחפצים מקוריים ב-SVG
+        const CHAR_SPECIES = [
+            { id: 'cat', name: 'חתול' }, { id: 'dog', name: 'כלבלב' }, { id: 'panda', name: 'פנדה' },
+            { id: 'duck', name: 'ברווז' }, { id: 'frog', name: 'צפרדע' }, { id: 'potato', name: 'תפוח אדמה' },
+            { id: 'avocado', name: 'אבוקדו' }, { id: 'coffee', name: 'כוס קפה' }, { id: 'robot', name: 'רובוט' },
+            { id: 'pizza', name: 'משולש פיצה' }, { id: 'ghost', name: 'רוח רפאים' }, { id: 'bee', name: 'דבורה' },
+            { id: 'owl', name: 'ינשוף' }, { id: 'dino', name: 'דינוזאור' }, { id: 'mushroom', name: 'פטרייה' },
+            { id: 'cloud', name: 'ענן' }, { id: 'lightning', name: 'ברק' }, { id: 'taco', name: 'טאקו' },
+            { id: 'donut', name: 'דונאט' }, { id: 'cactus', name: 'קקטוס' }, { id: 'planet', name: 'כוכב לכת' },
+            { id: 'rocket', name: 'טיל' }, { id: 'gem', name: 'יהלום' }, { id: 'camera', name: 'מצלמה' },
+            { id: 'controller', name: 'שלט משחק' }, { id: 'fire', name: 'אש' }, { id: 'star', name: 'כוכב' },
+            { id: 'heart_char', name: 'לב' }, { id: 'headphones_char', name: 'אוזניות' }, { id: 'mug', name: 'ספל תה' }
+        ];
+
+        const CHAR_MOODS = [
+            { id: 'happy', name: 'שמח' }, { id: 'cool', name: 'מגניב' }, { id: 'shocked', name: 'מופתע' },
+            { id: 'sleepy', name: 'ישנוני' }, { id: 'wink', name: 'קורץ' }, { id: 'angry', name: 'עצבני' },
+            { id: 'love', name: 'מאוהב' }, { id: 'derp', name: 'מבולבל' }, { id: 'meh', name: 'אדיש' },
+            { id: 'excited', name: 'נרגש' }
+        ];
+
+        const CHAR_ACCESSORIES = [
+            { id: 'none', name: 'בלי אביזר' }, { id: 'crown', name: 'כתר' }, { id: 'glasses', name: 'משקפי שמש' },
+            { id: 'party', name: 'כובע מסיבה' }, { id: 'halo', name: 'הילה' }, { id: 'sparkle', name: 'נצנוץ' },
+            { id: 'sweat', name: 'טיפת זיעה' }, { id: 'bow', name: 'פפיון' }
+        ];
+
+        const CHAR_COLORS = [
+            { hex: '#fde047', name: 'צהוב בננה' }, { hex: '#a7f3d0', name: 'מנטה' }, { hex: '#fbcfe8', name: 'ורוד בייבי' },
+            { hex: '#bae6fd', name: 'תכלת' }, { hex: '#fed7aa', name: 'אפרסק' }, { hex: '#ddd6fe', name: 'לבנדר' },
+            { hex: '#f87171', name: 'אדום פופ' }, { hex: '#86efac', name: 'ירוק דשא' }, { hex: '#fcd34d', name: 'כתום זהב' },
+            { hex: '#e2e8f0', name: 'אפור ענן' }
+        ];
+
+        const TEXT_ONLY_COLORS = ['#e11d48', '#008069', '#2563eb', '#7c3aed', '#d97706', '#0f172a', '#db2777', '#059669', '#ea580c'];
+
+        // פלטת פונטים עשירה (עברית + אנגלית)
+        const HE_FONTS = [
+            { id: 'Rubik', label: 'Rubik (מודרני עבה)' },
+            { id: 'Fredoka', label: 'Fredoka (עגול חמוד)' },
+            { id: 'Suez One', label: 'Suez One (פוסטר)' },
+            { id: 'Frank Ruhl Libre', label: 'Frank Ruhl (וינטג׳)' },
+            { id: 'Amatic SC', label: 'Amatic SC (כתב יד)' },
+            { id: 'Varela Round', label: 'Varela Round (נקי)' },
+            { id: 'Heebo', label: 'Heebo (שוויצרי)' }
+        ];
+        const EN_FONTS = [
+            { id: 'Bangers', label: 'Bangers (קומיקס)' },
+            { id: 'Pacifico', label: 'Pacifico (סקריפט)' },
+            { id: 'Playfair Display', label: 'Playfair (סריף יוקרתי)' },
+            { id: 'Righteous', label: 'Righteous (רטרו)' },
+            { id: 'Space Grotesk', label: 'Space Grotesk (טק)' },
+            { id: 'Fredoka', label: 'Fredoka (עגול)' }
+        ];
+
+        // 12 סגנונות טיפוגרפיה למדבקות "רק כיתוב"
+        const TEXT_STYLES = [
+            { id: 'stacked', name: 'פוסטר בשורות נטויות' },
+            { id: 'double_outline', name: 'קו מתאר כפול (Pop)' },
+            { id: 'ribbon', name: 'סרט באנר מעוצב' },
+            { id: 'highlight_boxes', name: 'תגיות הדגשה לכל מילה' },
+            { id: 'metallic', name: 'גרדיאנט מטאלי/הולוגרפי' },
+            { id: 'editorial', name: 'תגית סריף וינטג׳' },
+            { id: 'handwritten', name: 'כתב יד עם קו תחתון' },
+            { id: 'comic_3d', name: 'קומיקס 3D תלת-ממד' },
+            { id: 'neon_pill', name: 'שלט ניאון כהה' },
+            { id: 'stamp_circle', name: 'חותמת עגולה' },
+            { id: 'swiss', name: 'חיתוך שוויצרי נועז' },
+            { id: 'tape_note', name: 'פתק עם נייר דבק' }
+        ];
+
+        // 72 מדבקות רק כיתוב בעברית
+        const TEXT_ONLY_PHRASES = [
+            'סבבה', 'מה נסגר?', 'אין לי כוח', 'מתי זה נגמר?', 'אני על זה (לא)', 'נו באמת',
+            'מתה מצחוק', 'אוקיי.', 'טוב.', 'ביי', 'עכשיו באה', 'חמש דקות',
+            'אחרי קפה', 'דרמה!', 'מי אמר אני?', 'שמעתי הכול', 'קלאסי', 'לא קשור',
+            'המוח שלי נמס', 'דחוף חופשה', 'תכלס צודקת', 'אין מצב', 'ברוררר', 'וואי וואי',
+            'אפילו לא', 'מצטערת', 'שכחתי מזה', 'בדרך (עוד לא יצאתי)', 'תעצרי הכול', 'אמאל׳ה',
+            'מדהים', 'סומכת עלייך', 'תעדכני', 'בהצלחה עם זה', 'לא יודעת מה לומר', 'ממש לא',
+            'יאללה', 'נשמע חשוד', 'מסר סודי', 'איזה סרט', 'פחות...', 'מגניב לגמרי',
+            'הזיה', 'סבלנות', 'רעבה תמיד', 'זמן לישון', 'מחר נחשוב על זה', 'אפשר עזרה?',
+            'פיפי מצחוק', 'די נו', 'מה הפסדתי?', 'שלחתי לבד', 'תקלה זמנית', 'בבקשה לא',
+            'סגרנו!', 'תני לי שנייה', 'שקט בבקשה', 'אני בהלם', 'איך זה קרה?', 'קרה לי בדיוק',
+            'סופר דחוף', 'בלי לחץ', 'תודה רבה', 'חייבת לדעת', 'מבולבלת', 'אין תגובה',
+            'נחיה ונראה', 'זוכרת את זה?', 'רגע חושבים', 'אני גאונה', 'בוקר טוב', 'לילה טוב'
+        ];
+
+        const EXTRA_TEXT_ONLY_EN = [
+            'Literally me', 'Not my problem', 'Plot twist!', 'Send help', 'Mood.', 'Valid.',
+            'Slay', 'Bye.', 'No thoughts', "I'm fine", 'Loading...', 'Same.',
+            'Bestie please', 'Zero patience', 'Say less', 'Big yikes', 'Iconic.', 'Vibe check',
+            'Hard pass', 'Low battery', 'Mental note', 'Classic.', 'Too tired', 'Wait what?',
+            'Obsessed', 'Drama alert', 'Overthinking', 'Main character', 'Coffee first', 'Oopsie',
+            'Facts.', 'Real talk', 'Unbelievable', 'Just vibes', 'So extra', 'Zero clue',
+            'BRB crying', 'Out of office', 'Manifesting', 'Delulu mode', 'Peak comedy', 'Not today',
+            'Big mood', 'Chill out', 'Respect.', 'Wild.', 'Stay tuned', 'Keep going',
+            'You got this', 'Good vibes', 'Deep breath', 'No comments', 'Plot armor', 'Error 404',
+            'Typing...', 'Read receipt', 'On my way', '5 more mins', 'Send coffee', 'Need a nap',
+            'Brain lag', 'Soft launch', 'Hard launch', 'Core memory', 'Side quest', 'NPC energy',
+            'High key', 'Low key', 'Deadass?', 'Periodt.', 'Spill the tea', 'Ate that',
+            'No cap', 'Bet.', 'Cooked.', 'We move', 'It is what it is', 'Fair enough',
+            'Nice try', 'Good luck', 'Never mind', 'Forgotten.', 'Busy.', 'Sleeping.',
+            'Offline.', 'Do not disturb', 'SOS', 'Save me', 'Help!', 'Why though?',
+            'Actually no', 'Maybe later', 'Tomorrow.', 'Monday blues', 'Friday yay', 'Weekend!'
+        ];
+
+        const EXTRA_TEXT_ONLY_HEBRISH = [
+            'פלוט טוויסט', 'ליטרלי אני', 'מוד של יום ראשון', 'בייוש', 'סבבה לגמרי', 'קלאסי',
+            'לא קשור', 'וואי וואי', 'די אני מת', 'אפס סבלנות', 'וייבים טובים', 'דרמה רצינית',
+            'בלי לחץ אחי', 'ריל טוק', 'נו קאפ', 'היי קי', 'לוו קי', 'פאק איט',
+            'אוברטינקינג', 'קרינג׳ ברמה גבוהה', 'רנדומלי לגמרי', 'אווט אוף אופיס', 'פופקורן טיים', 'ספיל דה טי',
+            'פיור קומדי', 'טוטאלי אני', 'ממש מוד', 'דחוף קפה', 'בר״ב', 'לוודינג...',
+            'פייק ניוז', 'אפס אכפתיות', 'רספקט!', 'קול לגמרי', 'מגה סטאר', 'סיגמא מוד',
+            'בייסד.', 'פוגרס', 'טריגרד', 'צ׳יל ברמה 100', 'הייפ מוגזם', 'קלירלי לא',
+            'טרייד נעים', 'גוד לייף', 'נוט מיי ווייב', 'סופר דרמה', 'ביג נו', 'ביג יס',
+            'פליז נו', 'יאללה פלוס', 'בייבי סטפס', 'קראש על הקפה', 'וורקהוליק מוד', 'ג׳אסט וייבס',
+            'סליפי הד', 'מיני הפסקה', 'בלו מווד', 'סטטוס: שרוף', 'טיים אאוט', 'קאם דאון',
+            'סקרינשוט זריז', 'לג׳יט לגמרי', 'דאבל צ׳ק', 'גוסט מוד', 'שוק טוטאלי', 'סוללה 1%',
+            'איזי פיזי', 'לגמרי ברו', 'נו דיל', 'ביג דיל', 'ווירד פלקס', 'סטייל מטורף'
+        ];
+
+        // 120 מדבקות GIF עבריות מחולקות לחבילות
+        const GIF_PACKS = [
+            { badge: 'מצב רוח', icon: '🫠', phrases: ['הסוללה החברתית שלי נגמרה', 'חיוך של עייפות מצטברת', 'רשמית על מצב טיסה', 'מתפקדת על אדי קפה בלבד', 'המוח שלי ביקש הארכת זמן', 'מנסה להיראות פרודוקטיבית', 'הכול תחת שליטה (לא ממש)', 'מצב רוח: פוכה ומזגן', 'מי פה אחראי על השקט?', 'כשהיום הזה יסתיים תעירו אותי', 'אפס אנרגיה, מקסימום דרמה', 'מחכה לסופ״ש כבר מיום ראשון'] },
+            { badge: 'תגובות', icon: '👀', phrases: ['ראיתי את זה ואני בוחרת לשתוק', 'תני לי שנייה לעכל את ההודעה', 'זו בחירה מעניינת מאוד...', 'לא יכולה לאשר או להכחיש', 'קראתי פעמיים ועדיין בהלם', 'נרשמה הערה במערכת', 'מעבירה את זה למחלקת הטיפול', 'טוב שלמדתי משהו חדש היום', 'שואלת בשביל חברה (ברור)', 'יש לי הרבה שאלות כרגע', 'נשמע כמו משימה לעתיד', 'אויש, בדיוק נגמרה לי הסוללה'] },
+            { badge: 'דרמה', icon: '🚨', phrases: ['התרעת חפירה ברמה אדומה', 'עצרו את המוזיקה מיד!', 'יש פה סיפור רציני ביותר', 'אני צריכה פופקורן בשביל זה', 'האירוע יצא משליטה לחלוטין', 'צפו להתפתחויות בהמשך היום', 'רשמית נכנסנו לעונה החדשה', 'שערורייה בשידור חי', 'תכיני קפה, זה הולך להיות ארוך', 'זה הטוויסט של המאה', 'הלב שלי עצר לשנייה', 'מי מאשר את הדברים האלה?'] },
+            { badge: 'משרד', icon: '💻', phrases: ['הודעה זו יכלה להיות אימייל', 'נתראה בפגישה הבאה (לא)', 'סימנתי ביומן ולא אגיע', 'עובדת קשה על להיראות עסוקה', 'מערכות המחשב נחות כרגע', 'תשלחו לי סיכום בנקודות', 'שעה 16:00 ואני כבר בבית בראש', 'הדפדפן שלי פתוח על 48 טאבים', 'עוד דקה עושה הפסקת קפה', 'דוחה את המשימה הזו ל-2027', 'יש עדכון במערכת (שגיאה)', 'מצטיינת החודש בדחיינות'] },
+            { badge: 'אוכל', icon: '🍕', phrases: ['מי שאל מה אוכלים היום?', 'אני תמיד בעד עוד משולש', 'קפה ראשון של בוקר? עשירי.', 'מצב הצבירה שלי: פסטה', 'דיאטה מתחילה ביום ראשון הבא', 'שמעתי שנפתח קינוח?', 'חוק בסיס: לא מפריעים באוכל', 'הבטן שלי אישרה את התוכנית', 'משלוח הוא פתרון קסם להכול', 'מים זה חשוב אבל שוקולד יותר', 'שמרי לי ביס (בעצם את החצי)', 'ארוחת ערב בשעה 23:45 זה תקין'] },
+            { badge: 'טכנולוגיה', icon: '🔋', phrases: ['שגיאה 404: מוטיבציה לא נמצאה', 'טוען מצב רוח חדש... 2%', 'המערכת עברה לאתחול מחדש', 'קליטה נמוכה בהקשבה כרגע', 'העדכון נכשל — נסי שוב מחר', 'זיכרון פנימי מלא בשירים', 'נחסמה אפשרות להתעורר מוקדם', 'מצב לילה הופעל בצהריים', 'נא לא לכבות את הקפה', 'החיבור למציאות אבד זמנית', 'בדיקת סבלנות: נותרו 0 שניות', 'הגיבוי של שפיותי נדחה'] },
+            { badge: 'חברות', icon: '☕', phrases: ['מתי אנחנו נפגשות לרכל?', 'אל תדברי לפני שאנחנו מדברות', 'שומרת לך מקום ליד הקינוחים', 'את היחידה שמבינה את הבדיחות', 'דיברנו לפני דקה ויש לי עוד', 'אין מצב שאני יוצאת בלעדייך', 'זוכרת את היום ההוא? נקרעתי', 'שולחת חיבוק וירטואלי חזק', 'יאללה מסיבת פיג׳מות דחופה', 'את ה-MVP של השבוע שלי', 'מתארגנת בשנייה (לוקח לי שעה)', 'הצוות המנצח של הקבוצה'] },
+            { badge: 'לילה', icon: '🌙', phrases: ['אמרתי לעצמי שאשן מוקדם', 'גלילה אחרונה לפני השינה (3 בלילה)', 'כריות קראו לי ולא יכולתי לסרב', 'מחר אני בן אדם חדש לגמרי', 'כיבוי אורות כללי במערכת', 'מחשבות מקלחת בשעה לא חוקית', 'שעה אחת של שינה זה מספיק?', 'מבטלת את כל התוכניות למחר', 'עוטפת את עצמי בשמיכה לנצח', 'שעון מעורר זה מושג פילוסופי', 'לילה טוב לכל השפנים והנשמות', 'קמה רק כשהמקרר יקרא לי'] },
+            { badge: 'הפתעות', icon: '🎉', phrases: ['וואו, הפתעת אותי בגדול!', 'עבודה מטורפת, שאפו ענק!', 'איזה כיף שקפצת לבקר', 'מגיע לך גביע זהב על זה', 'בדיוק מה שהייתי צריכה לשמוע', 'כל הכבוד, עברת את המבחן', 'הרגע הזה שייך לספר ההיסטוריה', 'איך תמיד יוצא לך כזה טוב?', 'כפיים סוערות באולפן!', 'זה פשוט גאוני, אין מילים', 'מעריצה את הסבלנות שלך', 'חגגת את הניצחון הקטן היום?'] },
+            { badge: 'יום יום', icon: '🚦', phrases: ['תקועה בפקק של החיים', 'איפה שמתי את המפתחות?', 'נכנסתי לחדר ושכחתי למה', 'אומרת ״אני מיד״ וממשיכה לגלול', 'יוצאת מהבית? רק עם אוזניות', 'רוח קלילה הרסה את כל התסרוקת', 'כשמשהו עובד — לא נוגעים בו', 'מחכה לשליח עם אובססיה קלה', 'קניתי עוד משהו שלא הייתי צריכה', 'שוב שכחתי לקחת מטריה', 'מתכננת טיול לחו״ל בכל הפסקה', 'בדיוק חשבתי עלייך לפני שנייה'] }
+        ];
+
+        const EXTRA_GIF_EN = [
+            'Social Battery: 2%', 'Patience: 0%', 'Running on iced coffee', 'Brain is currently buffering',
+            'Did someone say snacks?', 'I was never here', 'Plot twist incoming...', 'Please leave a message',
+            'Currently on airplane mode', 'Me pretending to listen', 'Send memes immediately', 'Out of mental RAM',
+            'Error 404: Motivation missing', 'Officially done for today', 'Too glam to give a damn',
+            'Living in a side quest', 'Checking my calendar (no)', 'Surviving on pure vibes',
+            'This could have been a text', 'Zero thoughts, head empty', 'Loading new personality...',
+            'Certified overthinker', 'Hold my coffee please', 'Waiting for Friday like...',
+            'Unexpected plot twist!', 'Low energy, high drama', 'Do not perceive me today',
+            'Brain.exe stopped working', 'Task failed successfully', 'Current mood: horizontal',
+            'I need a vacation from life', 'Spoiler alert: I am tired', 'Reading between the lines',
+            '100% chaotic energy', 'Slightly stressed, mostly hungry', 'Making it up as I go',
+            'Adding that to my lore', 'Just here for the food', 'Unplugging for the night',
+            'Battery critically low', 'Professional procrastinator', 'Not my circus today',
+            'In my cozy era', 'Checking notifications nervously', 'Reply pending since 2024',
+            'Mood swing detected', 'Quietly judging this', 'Saving energy for later',
+            'Powered by sheer luck', 'Everything is fine (on fire)'
+        ];
+
+        const EXTRA_GIF_HEBRISH = [
+            'מוד: אאוט אוף אופיס', 'פלוט טוויסט של החיים', 'בדיקת וייבס דחופה', 'סוללה חברתית: 3%',
+            'המוח על מצב טיסה', 'ריל טוק — אין לי כוח', 'דרמה קווין בהפסקה', 'תעדכנו אותי בפולו-אפ',
+            'בספייס שלי כרגע', 'הלכתי לריסטארט מהיר', 'קרינג׳ מהחלל החיצון', 'פול טיים עייפות',
+            'מוד של יום ראשון בבוקר', 'ליטרלי בוכה מצחוק', 'אני בבאפרינג תמידי', 'דרוש קפה בטיימינג מושלם',
+            'עשיתי פאוור נאפ של 4 שעות', 'קומדיה טהורה בצ׳אט', 'פאלט פלט של דרמה', 'וייב של שישי בצהריים',
+            'מי פנוי לפרויקט סייד-קווסט?', 'סיימנו את הפאטצ׳ להיום', 'ספוילר: לא יקרה', 'פילטר של מציאות',
+            'סיסטם קראש רשמי', 'אפס דאגות, מקסימום פסטה', 'ממש לא באלי וייב כזה', 'הג׳נרל מוד שלי זה שינה',
+            'מיסד קול מהחיים', 'סטורי טיים רותח!', 'דחוף טעינה מהירה', 'טוטאלי לא פנוי כרגע',
+            'לוז צפוף של כלום', 'נוטיפיקיישן של סטרס', 'בווסט של קפאין', 'סוליד מוד להיום'
+        ];
+
+        /* =========================================================
+           סטייט אפליקציה גלובלי
+           ========================================================= */
+        let allStickers = [];
+        let customStickers = [];
+        let favorites = new Set();
+        let currentFilter = 'all';
+        let currentLang = 'all';
+        let creatorMode = 'character';
+        let searchQuery = '';
+        let displayedCount = 60;
+        const PAGE_SIZE = 60;
+        let currentModalSticker = null;
+        let toastTimer = null;
+
+        /* =========================================================
+           בניית מסד הנתונים (1,080+ מדבקות ייחודיות)
+           ========================================================= */
+        function buildStickerDatabase() {
+            try {
+                customStickers = JSON.parse(localStorage.getItem('ws_irl_custom_v4') || '[]');
+            } catch (e) {
+                customStickers = [];
+            }
+
+            try {
+                const favArr = JSON.parse(localStorage.getItem('ws_irl_favs_v4') || '[]');
+                favorites = new Set(Array.isArray(favArr) ? favArr : []);
+            } catch (e) {
+                favorites = new Set();
+            }
+
+            // 1. 285 מדבקות דמויות SVG בלי כיתוב
+            const chars = [];
+            for (let i = 0; i < 285; i++) {
+                const sp = CHAR_SPECIES[i % CHAR_SPECIES.length];
+                const md = CHAR_MOODS[(i * 3 + Math.floor(i / 15)) % CHAR_MOODS.length];
+                const acc = CHAR_ACCESSORIES[(i * 5 + Math.floor(i / 30)) % CHAR_ACCESSORIES.length];
+                const col = CHAR_COLORS[(i * 2 + Math.floor(i / 10)) % CHAR_COLORS.length];
+
+                chars.push({
+                    id: `char_${i}`,
+                    styleType: 'character',
+                    lang: 'all',
+                    species: sp.id,
+                    mood: md.id,
+                    accessory: acc.id,
+                    charColor: col.hex,
+                    whiteOutline: true,
+                    anim: ANIMS[i % ANIMS.length],
+                    text: `${sp.name} ${md.name}`,
+                    keywords: `${sp.name} ${md.name} ${acc.name} דמות בלי כיתוב svg`,
+                    isCustom: false
+                });
+            }
+
+            // 2. מדבקות רק כיתוב: עברית + English + Hebrish (~240)
+            const texts = [];
+            TEXT_ONLY_PHRASES.forEach((phrase, idx) => {
+                texts.push({
+                    id: `txt_he_${idx}`,
+                    styleType: 'text_only',
+                    lang: 'he',
+                    text: phrase,
+                    textColor: TEXT_ONLY_COLORS[idx % TEXT_ONLY_COLORS.length],
+                    fontFamily: HE_FONTS[idx % HE_FONTS.length].id,
+                    textStyle: TEXT_STYLES[idx % TEXT_STYLES.length].id,
+                    tilt: ((idx % 7) - 3) * 2.1,
+                    whiteOutline: true,
+                    anim: ANIMS[(idx * 2) % ANIMS.length],
+                    keywords: `${phrase} רק כיתוב טקסט עברית`,
+                    isCustom: false
+                });
+            });
+            EXTRA_TEXT_ONLY_EN.forEach((phrase, idx) => {
+                texts.push({
+                    id: `txt_en_${idx}`,
+                    styleType: 'text_only',
+                    lang: 'en',
+                    text: phrase,
+                    textColor: TEXT_ONLY_COLORS[(idx + 3) % TEXT_ONLY_COLORS.length],
+                    fontFamily: EN_FONTS[idx % EN_FONTS.length].id,
+                    textStyle: TEXT_STYLES[(idx * 5 + 2) % TEXT_STYLES.length].id,
+                    tilt: ((idx % 7) - 3) * 1.9,
+                    whiteOutline: true,
+                    anim: ANIMS[(idx * 3) % ANIMS.length],
+                    keywords: `${phrase} english text only`,
+                    isCustom: false
+                });
+            });
+            EXTRA_TEXT_ONLY_HEBRISH.forEach((phrase, idx) => {
+                texts.push({
+                    id: `txt_hb_${idx}`,
+                    styleType: 'text_only',
+                    lang: 'hebrish',
+                    text: phrase,
+                    textColor: TEXT_ONLY_COLORS[(idx + 6) % TEXT_ONLY_COLORS.length],
+                    fontFamily: HE_FONTS[(idx * 3 + 1) % HE_FONTS.length].id,
+                    textStyle: TEXT_STYLES[(idx * 7 + 4) % TEXT_STYLES.length].id,
+                    tilt: ((idx % 7) - 3) * 2.2,
+                    whiteOutline: true,
+                    anim: ANIMS[(idx * 5) % ANIMS.length],
+                    keywords: `${phrase} hebrish סלנג עברית אנגלית`,
+                    isCustom: false
+                });
+            });
+
+            // 3. מדבקות GIF / מעוצבות מתקדמות (550+)
+            const gifs = [];
+            let gIdx = 0;
+
+            GIF_PACKS.forEach((pack) => {
+                pack.phrases.forEach((phrase) => {
+                    gifs.push({
+                        id: `gif_he_${gIdx}`,
+                        styleType: 'gif',
+                        lang: 'he',
+                        text: phrase,
+                        badge: pack.badge,
+                        icon: pack.icon,
+                        template: TEMPLATES[gIdx % TEMPLATES.length],
+                        theme: THEME_KEYS[(gIdx * 3) % THEME_KEYS.length],
+                        anim: ANIMS[(gIdx * 2 + 1) % ANIMS.length],
+                        percent: [2, 5, 8, 12, 19, 88, 99][gIdx % 7],
+                        keywords: `${phrase} ${pack.badge} גיף gif עברית`,
+                        isCustom: false
+                    });
+                    gIdx++;
+                });
+            });
+
+            const enBadges = ['MOOD', 'WORK', 'TECH', 'VIBE', 'DRAMA', 'FOOD', 'DAILY', 'STATUS'];
+            const enIcons = ['⚡', '☕', '💻', '✨', '🚨', '🍕', '🔋', '🎬'];
+            for (let i = 0; i < 250; i++) {
+                const phrase = EXTRA_GIF_EN[i % EXTRA_GIF_EN.length];
+                const tmpl = TEMPLATES[(i + Math.floor(i / EXTRA_GIF_EN.length) * 3) % TEMPLATES.length];
+                const pct = [0, 1, 2, 3, 5, 7, 12, 15, 99, 100][i % 10];
+                gifs.push({
+                    id: `gif_en_${i}`,
+                    styleType: 'gif',
+                    lang: 'en',
+                    text: i >= EXTRA_GIF_EN.length && tmpl === 'meter' ? `${phrase.split(':')[0]}: ${pct}%` : phrase,
+                    badge: enBadges[i % enBadges.length],
+                    icon: enIcons[i % enIcons.length],
+                    template: tmpl,
+                    theme: THEME_KEYS[(i * 2 + Math.floor(i / 20)) % THEME_KEYS.length],
+                    anim: ANIMS[i % ANIMS.length],
+                    percent: pct,
+                    keywords: `${phrase} ${tmpl} english gif`,
+                    isCustom: false
+                });
+            }
+
+            const hbBadges = ['מוד', 'דחוף', 'וייב', 'סטטוס', 'פלוט', 'סלנג'];
+            const hbIcons = ['🔥', '🫠', '👀', '📱', '💥', '🧃'];
+            for (let i = 0; i < 180; i++) {
+                const phrase = EXTRA_GIF_HEBRISH[i % EXTRA_GIF_HEBRISH.length];
+                const tmpl = TEMPLATES[(i * 3 + Math.floor(i / 36)) % TEMPLATES.length];
+                const pct = [1, 2, 3, 5, 10, 88, 99][i % 7];
+                gifs.push({
+                    id: `gif_hb_${i}`,
+                    styleType: 'gif',
+                    lang: 'hebrish',
+                    text: phrase,
+                    badge: hbBadges[i % hbBadges.length],
+                    icon: hbIcons[i % hbIcons.length],
+                    template: tmpl,
+                    theme: THEME_KEYS[(i * 5) % THEME_KEYS.length],
+                    anim: ANIMS[(i + 2) % ANIMS.length],
+                    percent: pct,
+                    keywords: `${phrase} ${tmpl} hebrish gif`,
+                    isCustom: false
+                });
+            }
+
+            // שילוב מגוון (Interleave) כדי שבמסך "הכול" יופיעו מיד כל הסוגים והשפות
+            const interleaved = [];
+            const maxLen = Math.max(chars.length, texts.length, gifs.length);
+            for (let i = 0; i < maxLen; i++) {
+                if (i < gifs.length) interleaved.push(gifs[i]);
+                if (i < chars.length) interleaved.push(chars[i]);
+                if (i < texts.length) interleaved.push(texts[i]);
+            }
+
+            allStickers = [...customStickers, ...interleaved];
+        }
+
+        /* =========================================================
+           מחולל SVG לדמויות וחפצים מקוריים (תלת-ממדי עם גרדיאנטים והברקות)
+           ========================================================= */
+        function shadeHex(hex, percent) {
+            const num = parseInt((hex || '#fde047').replace('#', ''), 16);
+            const r = Math.min(255, Math.max(0, (num >> 16) + percent));
+            const g = Math.min(255, Math.max(0, ((num >> 8) & 0x00FF) + percent));
+            const b = Math.min(255, Math.max(0, (num & 0x0000FF) + percent));
+            return `#${(0x1000000 + (r << 16) + (g << 8) + b).toString(16).slice(1)}`;
+        }
+
+        function generateCharacterSVG(species, mood, accessory, fill, whiteOutline = true) {
+            const strokeColor = '#1e293b';
+            const uid = `${species}_${mood}_${(fill || '').replace('#', '')}_${Math.floor(Math.random() * 9999)}`;
+            const lightFill = shadeHex(fill, 46);
+            const darkFill = shadeHex(fill, -42);
+            const deepShadow = shadeHex(fill, -72);
+
+            const defs = `
+                <defs>
+                    <radialGradient id="bodyGrad_${uid}" cx="35%" cy="28%" r="72%">
+                        <stop offset="0%" stop-color="${lightFill}"/>
+                        <stop offset="55%" stop-color="${fill}"/>
+                        <stop offset="100%" stop-color="${darkFill}"/>
+                    </radialGradient>
+                    <linearGradient id="shineGrad_${uid}" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+                        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+                    </linearGradient>
+                    <radialGradient id="blushGrad_${uid}" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#fb7185" stop-opacity="0.78"/>
+                        <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="goldGrad_${uid}" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fef08a"/>
+                        <stop offset="50%" stop-color="#facc15"/>
+                        <stop offset="100%" stop-color="#ca8a04"/>
+                    </linearGradient>
+                    <linearGradient id="glassGrad_${uid}" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#334155"/>
+                        <stop offset="45%" stop-color="#0f172a"/>
+                        <stop offset="100%" stop-color="#020617"/>
+                    </linearGradient>
+                </defs>`;
+
+            const bodyPaint = `url(#bodyGrad_${uid})`;
+            const softGroundShadow = `<ellipse cx="100" cy="176" rx="46" ry="9" fill="#0f172a" opacity="0.14"/>`;
+            let bodyShapes = '';
+            let faceY = 108;
+
+            switch (species) {
+                case 'cat':
+                    bodyShapes = `
+                        <polygon points="48,90 36,30 86,62" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5" stroke-linejoin="round"/>
+                        <polygon points="54,78 46,42 74,60" fill="#fda4af" opacity="0.8"/>
+                        <polygon points="152,90 164,30 114,62" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5" stroke-linejoin="round"/>
+                        <polygon points="146,78 154,42 126,60" fill="#fda4af" opacity="0.8"/>
+                        <ellipse cx="100" cy="112" rx="58" ry="50" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <ellipse cx="80" cy="76" rx="22" ry="11" fill="url(#shineGrad_${uid})" transform="rotate(-18 80 76)"/>
+                        <path d="M90,64 L94,76 M100,62 L100,77 M110,64 L106,76" stroke="${deepShadow}" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+                        <path d="M40,114 L58,116 M38,124 L56,123 M160,114 L142,116 M162,124 L144,123" stroke="${strokeColor}" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>`;
+                    break;
+                case 'dog':
+                    bodyShapes = `
+                        <ellipse cx="44" cy="108" rx="19" ry="40" transform="rotate(18 44 108)" fill="#b45309" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <ellipse cx="156" cy="108" rx="19" ry="40" transform="rotate(-18 156 108)" fill="#b45309" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <ellipse cx="100" cy="112" rx="55" ry="50" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <ellipse cx="82" cy="74" rx="22" ry="11" fill="url(#shineGrad_${uid})" transform="rotate(-15 82 74)"/>
+                        <ellipse cx="100" cy="126" rx="20" ry="13" fill="#fff7ed" opacity="0.85"/>`;
+                    break;
+                case 'panda':
+                    bodyShapes = `
+                        <circle cx="58" cy="64" r="19" fill="#1e293b" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <circle cx="142" cy="64" r="19" fill="#1e293b" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <circle cx="100" cy="110" r="54" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <ellipse cx="80" cy="72" rx="22" ry="10" fill="url(#shineGrad_${uid})" transform="rotate(-16 80 72)"/>
+                        <ellipse cx="78" cy="104" rx="16" ry="13" transform="rotate(-16 78 104)" fill="#1e293b" opacity="0.82"/>
+                        <ellipse cx="122" cy="104" rx="16" ry="13" transform="rotate(16 122 104)" fill="#1e293b" opacity="0.82"/>`;
+                    break;
+                case 'duck':
+                    bodyShapes = `
+                        <circle cx="100" cy="108" r="54" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <ellipse cx="82" cy="70" rx="22" ry="10" fill="url(#shineGrad_${uid})" transform="rotate(-18 82 70)"/>
+                        <ellipse cx="100" cy="130" rx="24" ry="12" fill="#fb923c" stroke="${strokeColor}" stroke-width="4"/>
+                        <ellipse cx="96" cy="126" rx="12" ry="4" fill="#fed7aa" opacity="0.8"/>`;
+                    faceY = 98;
+                    break;
+                case 'frog':
+                    bodyShapes = `
+                        <circle cx="64" cy="68" r="21" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <circle cx="136" cy="68" r="21" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <ellipse cx="100" cy="114" rx="58" ry="44" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <ellipse cx="80" cy="84" rx="20" ry="8" fill="url(#shineGrad_${uid})"/>`;
+                    break;
+                case 'potato':
+                    bodyShapes = `
+                        <path d="M56,74 C52,42 148,38 152,82 C156,126 154,162 100,164 C48,166 42,124 56,74 Z" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <ellipse cx="80" cy="68" rx="18" ry="9" fill="url(#shineGrad_${uid})" transform="rotate(-15 80 68)"/>
+                        <circle cx="66" cy="138" r="4" fill="${darkFill}" opacity="0.5"/>
+                        <circle cx="136" cy="82" r="3.5" fill="${darkFill}" opacity="0.5"/>`;
+                    break;
+                case 'avocado':
+                    bodyShapes = `
+                        <path d="M100,36 C136,36 156,96 156,126 C156,158 130,170 100,170 C70,170 44,158 44,126 C44,96 64,36 100,36 Z" fill="#15803d" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <path d="M100,50 C128,50 144,102 144,126 C144,148 122,158 100,158 C78,158 56,148 56,126 C56,102 72,50 100,50 Z" fill="${bodyPaint}"/>
+                        <circle cx="100" cy="134" r="19" fill="#78350f" stroke="${strokeColor}" stroke-width="4"/>
+                        <ellipse cx="93" cy="127" rx="6" ry="4" fill="#d97706" opacity="0.7" transform="rotate(-25 93 127)"/>`;
+                    faceY = 96;
+                    break;
+                case 'coffee':
+                    bodyShapes = `
+                        <path d="M74,40 Q68,26 78,18 M100,36 Q94,22 104,12 M124,40 Q118,26 128,18" fill="none" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+                        <polygon points="56,70 144,70 132,162 68,162" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5" stroke-linejoin="round"/>
+                        <rect x="44" y="54" width="112" height="20" rx="8" fill="#ffffff" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <rect x="61" y="96" width="78" height="40" rx="6" fill="#f5f5f4" stroke="${strokeColor}" stroke-width="3" opacity="0.7"/>`;
+                    faceY = 114;
+                    break;
+                case 'robot':
+                    bodyShapes = `
+                        <line x1="100" y1="34" x2="100" y2="62" stroke="${strokeColor}" stroke-width="5"/>
+                        <circle cx="100" cy="28" r="10" fill="#ef4444" stroke="${strokeColor}" stroke-width="4"/>
+                        <circle cx="96" cy="25" r="3" fill="#fecaca"/>
+                        <rect x="44" y="62" width="112" height="96" rx="24" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <rect x="56" y="74" width="88" height="16" rx="8" fill="url(#shineGrad_${uid})"/>
+                        <rect x="30" y="92" width="14" height="36" rx="6" fill="#64748b" stroke="${strokeColor}" stroke-width="4"/>
+                        <rect x="156" y="92" width="14" height="36" rx="6" fill="#64748b" stroke="${strokeColor}" stroke-width="4"/>`;
+                    break;
+                case 'ghost':
+                    bodyShapes = `
+                        <path d="M46,162 L46,102 C46,54 154,54 154,102 L154,162 L134,146 L116,162 L100,146 L84,162 L66,146 Z" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5" stroke-linejoin="round"/>
+                        <ellipse cx="82" cy="74" rx="20" ry="10" fill="url(#shineGrad_${uid})" transform="rotate(-18 82 74)"/>`;
+                    break;
+                case 'cloud':
+                    bodyShapes = `
+                        <path d="M52,140 C30,140 26,106 50,102 C50,70 86,58 104,76 C124,60 158,76 152,106 C176,110 172,140 148,140 Z" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5" stroke-linejoin="round"/>
+                        <ellipse cx="84" cy="86" rx="20" ry="8" fill="url(#shineGrad_${uid})"/>`;
+                    faceY = 116;
+                    break;
+                default:
+                    bodyShapes = `
+                        <circle cx="100" cy="110" r="54" fill="${bodyPaint}" stroke="${strokeColor}" stroke-width="4.5"/>
+                        <ellipse cx="80" cy="74" rx="22" ry="11" fill="url(#shineGrad_${uid})" transform="rotate(-18 80 74)"/>`;
+                    break;
+            }
+
+            // הבעות פנים עשירות עם דאבל-קאצ'לייט וסומק רך
+            let face = '';
+            const ey = faceY - 4;
+            const my = faceY + 16;
+            const blush = `
+                <ellipse cx="64" cy="${ey + 11}" rx="11" ry="6.5" fill="url(#blushGrad_${uid})"/>
+                <ellipse cx="136" cy="${ey + 11}" rx="11" ry="6.5" fill="url(#blushGrad_${uid})"/>`;
+            const glossyEyes = `
+                <circle cx="79" cy="${ey}" r="9.5" fill="#0f172a"/>
+                <circle cx="76" cy="${ey - 3.5}" r="3.4" fill="#ffffff"/>
+                <circle cx="82.5" cy="${ey + 3.2}" r="1.6" fill="#ffffff" opacity="0.85"/>
+                <circle cx="121" cy="${ey}" r="9.5" fill="#0f172a"/>
+                <circle cx="118" cy="${ey - 3.5}" r="3.4" fill="#ffffff"/>
+                <circle cx="124.5" cy="${ey + 3.2}" r="1.6" fill="#ffffff" opacity="0.85"/>`;
+
+            switch (mood) {
+                case 'cool':
+                    face = `${blush}
+                        <rect x="60" y="${ey - 9}" width="34" height="20" rx="7" fill="url(#glassGrad_${uid})" stroke="#0f172a" stroke-width="3"/>
+                        <rect x="106" y="${ey - 9}" width="34" height="20" rx="7" fill="url(#glassGrad_${uid})" stroke="#0f172a" stroke-width="3"/>
+                        <line x1="66" y1="${ey - 5}" x2="78" y2="${ey + 5}" stroke="#ffffff" stroke-width="2.5" opacity="0.45" stroke-linecap="round"/>
+                        <line x1="112" y1="${ey - 5}" x2="124" y2="${ey + 5}" stroke="#ffffff" stroke-width="2.5" opacity="0.45" stroke-linecap="round"/>
+                        <line x1="94" y1="${ey}" x2="106" y2="${ey}" stroke="#0f172a" stroke-width="4"/>
+                        <path d="M88,${my} Q102,${my + 11} 115,${my - 2}" fill="none" stroke="${strokeColor}" stroke-width="4" stroke-linecap="round"/>`;
+                    break;
+                case 'shocked':
+                    face = `${blush}
+                        <circle cx="79" cy="${ey}" r="11" fill="#ffffff" stroke="${strokeColor}" stroke-width="3.5"/>
+                        <circle cx="79" cy="${ey}" r="4.5" fill="${strokeColor}"/>
+                        <circle cx="77" cy="${ey - 2}" r="1.6" fill="#fff"/>
+                        <circle cx="121" cy="${ey}" r="11" fill="#ffffff" stroke="${strokeColor}" stroke-width="3.5"/>
+                        <circle cx="121" cy="${ey}" r="4.5" fill="${strokeColor}"/>
+                        <circle cx="119" cy="${ey - 2}" r="1.6" fill="#fff"/>
+                        <ellipse cx="100" cy="${my + 3}" rx="8.5" ry="11.5" fill="#991b1b" stroke="${strokeColor}" stroke-width="3.5"/>`;
+                    break;
+                case 'sleepy':
+                    face = `${blush}
+                        <path d="M68,${ey} Q79,${ey + 9} 90,${ey}" fill="none" stroke="${strokeColor}" stroke-width="4.5" stroke-linecap="round"/>
+                        <path d="M110,${ey} Q121,${ey + 9} 132,${ey}" fill="none" stroke="${strokeColor}" stroke-width="4.5" stroke-linecap="round"/>
+                        <circle cx="100" cy="${my + 2}" r="4.5" fill="${strokeColor}"/>
+                        <text x="148" y="${ey - 16}" font-size="16" font-weight="900" fill="#64748b">Z</text>`;
+                    break;
+                case 'wink':
+                    face = `${blush}
+                        <circle cx="79" cy="${ey}" r="9" fill="#0f172a"/>
+                        <circle cx="76" cy="${ey - 3}" r="3.2" fill="#ffffff"/>
+                        <path d="M110,${ey} Q121,${ey - 10} 132,${ey}" fill="none" stroke="${strokeColor}" stroke-width="4.5" stroke-linecap="round"/>
+                        <path d="M86,${my} Q100,${my + 15} 114,${my}" fill="none" stroke="${strokeColor}" stroke-width="4.5" stroke-linecap="round"/>`;
+                    break;
+                case 'angry':
+                    face = `
+                        <line x1="65" y1="${ey - 14}" x2="90" y2="${ey - 5}" stroke="${strokeColor}" stroke-width="5" stroke-linecap="round"/>
+                        <line x1="135" y1="${ey - 14}" x2="110" y2="${ey - 5}" stroke="${strokeColor}" stroke-width="5" stroke-linecap="round"/>
+                        ${glossyEyes}
+                        <path d="M86,${my + 9} Q100,${my - 6} 114,${my + 9}" fill="none" stroke="${strokeColor}" stroke-width="4.5" stroke-linecap="round"/>`;
+                    break;
+                case 'love':
+                    face = `${blush}
+                        <text x="79" y="${ey + 8}" text-anchor="middle" font-size="22">❤️</text>
+                        <text x="121" y="${ey + 8}" text-anchor="middle" font-size="22">❤️</text>
+                        <path d="M88,${my} Q100,${my + 13} 112,${my}" fill="none" stroke="${strokeColor}" stroke-width="4" stroke-linecap="round"/>`;
+                    break;
+                case 'excited':
+                    face = `${blush}${glossyEyes}
+                        <path d="M80,${my - 3} Q100,${my + 22} 120,${my - 3} Z" fill="#ef4444" stroke="${strokeColor}" stroke-width="3.5"/>
+                        <ellipse cx="100" cy="${my + 8}" rx="10" ry="4.5" fill="#fda4af"/>`;
+                    break;
+                case 'happy':
+                default:
+                    face = `${blush}${glossyEyes}
+                        <path d="M86,${my} Q100,${my + 14} 114,${my}" fill="none" stroke="${strokeColor}" stroke-width="4.5" stroke-linecap="round"/>`;
+                    break;
+            }
+
+            // אביזרים תלת-ממדיים מפורטים
+            let accSvg = '';
+            switch (accessory) {
+                case 'crown':
+                    accSvg = `
+                        <polygon points="72,50 78,20 100,36 122,20 128,50" fill="url(#goldGrad_${uid})" stroke="${strokeColor}" stroke-width="4" stroke-linejoin="round"/>
+                        <circle cx="100" cy="40" r="4" fill="#ef4444"/>
+                        <circle cx="84" cy="43" r="2.8" fill="#38bdf8"/>
+                        <circle cx="116" cy="43" r="2.8" fill="#38bdf8"/>`;
+                    break;
+                case 'party':
+                    accSvg = `
+                        <polygon points="76,58 100,12 124,58" fill="#ec4899" stroke="${strokeColor}" stroke-width="4" stroke-linejoin="round"/>
+                        <line x1="84" y1="42" x2="116" y2="42" stroke="#facc15" stroke-width="5"/>
+                        <circle cx="100" cy="12" r="8" fill="#facc15" stroke="${strokeColor}" stroke-width="3"/>`;
+                    break;
+                case 'halo':
+                    accSvg = `<ellipse cx="100" cy="24" rx="30" ry="9" fill="none" stroke="url(#goldGrad_${uid})" stroke-width="7"/>`;
+                    break;
+                case 'bow':
+                    accSvg = `
+                        <polygon points="100,48 74,32 74,62" fill="#f43f5e" stroke="${strokeColor}" stroke-width="3.5" stroke-linejoin="round"/>
+                        <polygon points="100,48 126,32 126,62" fill="#f43f5e" stroke="${strokeColor}" stroke-width="3.5" stroke-linejoin="round"/>
+                        <circle cx="100" cy="48" r="6.5" fill="#fb7185" stroke="${strokeColor}" stroke-width="3"/>`;
+                    break;
+                case 'sweat':
+                    accSvg = `<path d="M148,74 Q160,92 148,98 Q136,92 148,74 Z" fill="#38bdf8" stroke="${strokeColor}" stroke-width="3"/><circle cx="145" cy="86" r="2.2" fill="#fff"/>`;
+                    break;
+                case 'sparkle':
+                    accSvg = `<text x="148" y="54" font-size="26">✨</text>`;
+                    break;
+            }
+
+            const outlineClass = whiteOutline ? 'diecut-svg-outline' : '';
+            return `
+                <div class="diecut-svg-wrap ${outlineClass} w-full h-full flex items-center justify-center">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        ${defs}
+                        ${softGroundShadow}
+                        ${bodyShapes}
+                        ${face}
+                        ${accSvg}
+                    </svg>
+                </div>`;
+        }
+
+        /* =========================================================
+           רינדור HTML של כל סוגי המדבקות (כולל 12 סגנונות טקסט ו-14 תבניות GIF)
+           ========================================================= */
+        function renderTextOnlyStyled(s, isLarge, animCls) {
+            const tilt = typeof s.tilt === 'number' ? s.tilt : 0;
+            const dirCls = s.lang === 'en' ? 'ltr-isolate' : '';
+            const font = s.fontFamily || (s.lang === 'en' ? 'Fredoka' : 'Rubik');
+            const color = s.textColor || '#e11d48';
+            const style = s.textStyle || 'double_outline';
+            const words = String(s.text || '').split(/\s+/);
+            const safeText = escapeHTML(s.text);
+            const baseSize = isLarge ? 'text-4xl sm:text-5xl' : 'text-lg sm:text-xl';
+
+            switch (style) {
+                case 'highlight_boxes':
+                    return `
+                        <div class="flex flex-wrap items-center justify-center gap-1 p-2 select-none ${animCls} ${dirCls}" style="transform: rotate(${tilt}deg); font-family: '${font}', sans-serif;">
+                            ${words.map((w, i) => `
+                                <span class="px-2.5 py-0.5 rounded-lg font-black ${isLarge ? 'text-3xl sm:text-4xl' : 'text-sm sm:text-base'} text-white shadow-md"
+                                      style="background:${i % 2 === 0 ? color : '#0f172a'}; transform: rotate(${i % 2 === 0 ? -3 : 3}deg);">
+                                    ${escapeHTML(w)}
+                                </span>`).join('')}
+                        </div>`;
+
+                case 'ribbon':
+                    return `
+                        <div class="flex items-center justify-center p-2 select-none ${animCls}" style="transform: rotate(${tilt}deg);">
+                            <div class="txt-style-ribbon px-4 py-2 rounded-full text-white font-black ${baseSize} ${dirCls}" style="background: linear-gradient(135deg, ${color}, #0f172a); font-family: '${font}', sans-serif;">
+                                ${safeText}
+                            </div>
+                        </div>`;
+
+                case 'metallic':
+                    return `
+                        <div class="flex items-center justify-center text-center p-2 select-none ${animCls}" style="transform: rotate(${tilt}deg);">
+                            <div class="txt-style-metallic font-black ${baseSize} ${dirCls}" style="font-family: '${font}', sans-serif;">
+                                ${safeText}
+                            </div>
+                        </div>`;
+
+                case 'editorial':
+                    return `
+                        <div class="flex items-center justify-center text-center p-2 select-none ${animCls}" style="transform: rotate(${tilt}deg);">
+                            <div class="bg-[#fffdf7] border-2 border-slate-900 rounded-md px-3.5 py-2 shadow-md">
+                                <div class="font-black italic ${isLarge ? 'text-3xl sm:text-4xl' : 'text-base sm:text-lg'} text-slate-900 leading-tight ${dirCls}" style="font-family: 'Frank Ruhl Libre', 'Playfair Display', serif;">
+                                    “${safeText}”
+                                </div>
+                            </div>
+                        </div>`;
+
+                case 'handwritten':
+                    return `
+                        <div class="flex flex-col items-center justify-center text-center p-2 select-none ${animCls}" style="transform: rotate(${tilt}deg);">
+                            <div class="font-bold ${isLarge ? 'text-5xl' : 'text-2xl sm:text-3xl'} leading-none ${dirCls}" style="color: ${color}; font-family: '${s.lang === 'en' ? 'Pacifico' : 'Amatic SC'}', cursive;">
+                                ${safeText}
+                            </div>
+                            <div class="w-4/5 h-1.5 rounded-full mt-1 opacity-75" style="background:${color}; transform: rotate(-1deg);"></div>
+                        </div>`;
+
+                case 'comic_3d':
+                    return `
+                        <div class="flex items-center justify-center text-center p-2 select-none ${animCls}" style="transform: rotate(${tilt}deg);">
+                            <div class="txt-style-3d font-black ${isLarge ? 'text-5xl' : 'text-2xl'} tracking-wide ${dirCls}" style="color: ${color === '#0f172a' ? '#facc15' : color}; font-family: '${s.lang === 'en' ? 'Bangers' : 'Rubik'}', sans-serif;">
+                                ${safeText}
+                            </div>
+                        </div>`;
+
+                case 'neon_pill':
+                    return `
+                        <div class="flex items-center justify-center p-2 select-none ${animCls}" style="transform: rotate(${tilt}deg);">
+                            <div class="txt-style-neon-pill px-4 py-2 rounded-2xl text-cyan-300 neon-text font-black ${baseSize} ${dirCls}" style="font-family: '${font}', sans-serif;">
+                                ${safeText}
+                            </div>
+                        </div>`;
+
+                case 'stamp_circle':
+                    return `
+                        <div class="flex items-center justify-center p-2 select-none ${animCls}" style="transform: rotate(${tilt - 4}deg);">
+                            <div class="border-4 border-double rounded-full px-4 py-3 text-center bg-white/80 shadow-md" style="border-color: ${color}; color: ${color};">
+                                <div class="font-black ${isLarge ? 'text-2xl sm:text-3xl' : 'text-xs sm:text-sm'} leading-tight ${dirCls}" style="font-family: '${font}', sans-serif;">
+                                    ${safeText}
+                                </div>
+                            </div>
+                        </div>`;
+
+                case 'swiss':
+                    return `
+                        <div class="flex items-center justify-center p-2 select-none ${animCls}" style="transform: rotate(${tilt}deg);">
+                            <div class="txt-style-swiss bg-white text-slate-950 border-2 border-slate-950 px-3.5 py-2 font-black ${baseSize} ${dirCls}" style="font-family: 'Heebo', 'Space Grotesk', sans-serif;">
+                                ${safeText}
+                            </div>
+                        </div>`;
+
+                case 'tape_note':
+                    return `
+                        <div class="flex items-center justify-center p-2 select-none ${animCls}" style="transform: rotate(${tilt}deg);">
+                            <div class="txt-style-tape relative bg-[#fef9c3] text-slate-900 px-3.5 py-2.5 rounded-sm font-black ${isLarge ? 'text-3xl' : 'text-sm sm:text-base'} ${dirCls}" style="font-family: '${font}', sans-serif;">
+                                <span class="absolute -top-2.5 left-1/2 -translate-x-1/2 w-10 h-3 bg-white/75 border border-gray-300/60 rotate-2"></span>
+                                ${safeText}
+                            </div>
+                        </div>`;
+
+                case 'stacked':
+                    return `
+                        <div class="flex flex-col items-center justify-center text-center p-2 select-none ${animCls}" style="transform: rotate(${tilt}deg); font-family: '${font}', sans-serif;">
+                            ${words.map((w, i) => `
+                                <span class="txt-style-double ${isLarge ? 'txt-style-double-lg text-4xl sm:text-5xl' : 'text-xl sm:text-2xl'} font-black leading-[1.02] ${dirCls}"
+                                      style="color: ${i % 2 === 0 ? color : '#0f172a'}; transform: translateX(${i % 2 === 0 ? -4 : 4}px);">
+                                    ${escapeHTML(w)}
+                                </span>`).join('')}
+                        </div>`;
+
+                case 'double_outline':
+                default:
+                    return `
+                        <div class="flex items-center justify-center text-center p-2 select-none ${animCls}" style="transform: rotate(${tilt}deg);">
+                            <div class="${s.whiteOutline !== false ? 'txt-style-double' : ''} ${isLarge && s.whiteOutline !== false ? 'txt-style-double-lg' : ''} font-black ${baseSize} ${dirCls}" style="color: ${color}; font-family: '${font}', sans-serif;">
+                                ${safeText}
+                            </div>
+                        </div>`;
+            }
+        }
+
+        function renderStickerHTML(s, isLarge = false) {
+            const animCls = `anim-${s.anim || 'bounce'}`;
+
+            // א. מדבקת דמות SVG בלי כיתוב
+            if (s.styleType === 'character') {
+                const sizeCls = isLarge ? 'w-64 h-64 sm:w-72 sm:h-72' : 'w-28 h-28 sm:w-32 sm:h-32';
+                return `
+                    <div class="${sizeCls} flex items-center justify-center select-none ${animCls}">
+                        ${generateCharacterSVG(s.species, s.mood, s.accessory, s.charColor || '#fde047', s.whiteOutline !== false)}
+                    </div>`;
+            }
+
+            // ב. מדבקת רק כיתוב קלאסית עם 12 סגנונות טיפוגרפיה מגוונים
+            if (s.styleType === 'text_only') {
+                return renderTextOnlyStyled(s, isLarge, animCls);
+            }
+
+            // ג. מדבקת GIF מעוצבת (14 תבניות עשירות)
+            const t = THEMES[s.theme] || THEMES.whatsapp;
+            const iconSize = isLarge ? 'text-5xl sm:text-6xl' : 'text-3xl sm:text-4xl';
+            const textSize = isLarge ? 'text-2xl sm:text-3xl' : 'text-xs sm:text-sm';
+            const pad = isLarge ? 'p-6 sm:p-8 min-h-[260px] sm:min-h-[300px] w-full' : 'p-3 min-h-[145px] sm:min-h-[158px] w-full';
+            const badgeText = escapeHTML(s.badge || 'GIF');
+            const dirCls = s.lang === 'en' ? 'ltr-isolate' : '';
+            const safeText = escapeHTML(s.text);
+            const safeIcon = escapeHTML(s.icon || '✨');
+
+            switch (s.template) {
+                case 'y2k':
+                    return `
+                        <div class="y2k-holo text-slate-900 border-2 border-white rounded-3xl ${pad} flex flex-col items-center justify-center text-center relative overflow-hidden select-none">
+                            <span class="absolute top-2 left-2.5 text-[10px] font-black text-white drop-shadow">✦ Y2K</span>
+                            <span class="absolute bottom-2 right-2.5 text-[11px] font-black text-white drop-shadow">✦</span>
+                            <div class="${animCls} flex flex-col items-center justify-center">
+                                <div class="${iconSize} mb-1.5">${safeIcon}</div>
+                                <div class="font-display italic font-black ${textSize} leading-tight bg-white/85 px-3 py-1 rounded-full shadow-sm ${dirCls}">${safeText}</div>
+                            </div>
+                        </div>`;
+
+                case 'polaroid':
+                    return `
+                        <div class="polaroid-card bg-white text-slate-800 border border-slate-200 rounded-md p-2 pb-5 flex flex-col justify-between select-none w-full transform -rotate-1 ${isLarge ? 'min-h-[260px] sm:min-h-[300px]' : 'min-h-[145px] sm:min-h-[158px]'}">
+                            <div class="${t.bg} flex-1 rounded-sm flex items-center justify-center p-2">
+                                <div class="${animCls} ${iconSize}">${safeIcon}</div>
+                            </div>
+                            <div class="font-display font-bold ${isLarge ? 'text-xl mt-3' : 'text-[11px] mt-1.5'} text-center leading-tight ${dirCls}">${safeText}</div>
+                        </div>`;
+
+                case 'chatbubble':
+                    return `
+                        <div class="bg-[#efeae2] border border-gray-300 rounded-2xl ${pad} flex flex-col items-center justify-center select-none relative">
+                            <div class="${animCls} bg-[#d9fdd3] text-[#111b21] border border-[#008069]/20 rounded-2xl rounded-tr-none px-3 py-2.5 shadow-sm max-w-[96%]">
+                                <div class="font-bold ${textSize} leading-tight ${dirCls}">${safeIcon} ${safeText}</div>
+                                <div class="text-[9px] text-emerald-700 font-bold text-left mt-1">12:34 ✓✓</div>
+                            </div>
+                        </div>`;
+
+                case 'badge3d':
+                    return `
+                        <div class="badge3d-card ${t.bg} ${t.text} border-[4px] border-white outline outline-2 outline-slate-900 rounded-2xl ${pad} flex flex-col items-center justify-center text-center relative select-none">
+                            <span class="${t.accent} text-[9px] font-black px-2 py-0.5 rounded-full absolute top-2 left-2">${badgeText}</span>
+                            <div class="${animCls} flex flex-col items-center justify-center">
+                                <div class="${iconSize} mb-1">${safeIcon}</div>
+                                <div class="font-display font-black ${textSize} leading-tight ${dirCls}">${safeText}</div>
+                            </div>
+                        </div>`;
+
+                case 'minimal':
+                    return `
+                        <div class="bg-white text-slate-900 border border-slate-200 rounded-2xl ${pad} flex flex-col items-start justify-between text-right select-none shadow-sm">
+                            <div class="w-full flex items-center justify-between">
+                                <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+                                <span class="text-[9px] font-mono text-slate-400 font-bold">${badgeText}</span>
+                            </div>
+                            <div class="${animCls} w-full my-auto py-2">
+                                <div class="font-display font-black ${isLarge ? 'text-3xl' : 'text-sm'} leading-tight ${dirCls}">${safeText}</div>
+                            </div>
+                            <div class="text-sm opacity-75">${safeIcon}</div>
+                        </div>`;
+
+                case 'meter':
+                case 'battery':
+                    const pct = typeof s.percent === 'number' ? s.percent : 7;
+                    return `
+                        <div class="${t.bg} ${t.text} border-2 ${t.border} rounded-2xl ${pad} flex flex-col items-center justify-center text-center relative shadow-md overflow-hidden select-none">
+                            <span class="gif-chip absolute top-2 left-2">${pct}%</span>
+                            <div class="${animCls} flex flex-col items-center justify-center w-full">
+                                <div class="${iconSize} mb-1">${safeIcon}</div>
+                                <div class="font-display font-black ${textSize} leading-tight mb-2 ${dirCls}">${safeText}</div>
+                                <div class="w-4/5 max-w-[170px] h-3.5 bg-black/15 rounded-full p-0.5 border border-current overflow-hidden">
+                                    <div class="h-full ${pct > 50 ? 'bg-emerald-500' : 'bg-rose-500'} rounded-full" style="width:${Math.max(8, pct)}%;"></div>
+                                </div>
+                            </div>
+                        </div>`;
+
+                case 'stamp':
+                    return `
+                        <div class="bg-white border-4 border-dashed border-rose-600 rounded-2xl ${pad} flex flex-col items-center justify-center text-center relative shadow-md select-none">
+                            <div class="${animCls} border-4 border-rose-600 text-rose-600 rounded-xl px-3 py-2 transform -rotate-3">
+                                <div class="${iconSize} mb-0.5">${safeIcon}</div>
+                                <div class="font-display font-black ${textSize} leading-tight ${dirCls}">${safeText}</div>
+                            </div>
+                        </div>`;
+
+                case 'news':
+                    return `
+                        <div class="bg-slate-900 text-white rounded-2xl overflow-hidden flex flex-col justify-between shadow-md select-none w-full ${isLarge ? 'min-h-[260px] sm:min-h-[300px]' : 'min-h-[145px] sm:min-h-[158px]'}">
+                            <div class="bg-red-600 text-white text-[10px] font-black px-3 py-1 flex items-center justify-between">
+                                <span>● LIVE</span>
+                                <span>מבזק מיוחד</span>
+                            </div>
+                            <div class="${animCls} flex-1 flex flex-col items-center justify-center p-3 text-center">
+                                <div class="${iconSize} mb-1">${safeIcon}</div>
+                                <div class="font-display font-black ${textSize} leading-tight ${dirCls}">${safeText}</div>
+                            </div>
+                            <div class="bg-yellow-400 text-slate-950 text-[9px] font-black px-2 py-0.5 text-center">BREAKING NEWS</div>
+                        </div>`;
+
+                case 'terminal':
+                    return `
+                        <div class="bg-slate-950 text-emerald-400 border-2 border-emerald-500/50 rounded-2xl ${pad} flex flex-col justify-between font-mono shadow-md select-none text-right">
+                            <div class="flex items-center gap-1 mb-1">
+                                <span class="w-2 h-2 rounded-full bg-red-500"></span>
+                                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                                <span class="text-[9px] text-emerald-500/80 mr-auto">SYSTEM.EXE</span>
+                            </div>
+                            <div class="${animCls} my-auto text-center">
+                                <div class="${iconSize} mb-1">${safeIcon}</div>
+                                <div class="font-bold ${textSize} leading-tight ${dirCls}">&gt; ${safeText}_</div>
+                            </div>
+                            <div class="text-[9px] text-emerald-500/70">STATUS: OK</div>
+                        </div>`;
+
+                case 'neon':
+                    return `
+                        <div class="neon-card border-2 border-cyan-400/70 rounded-2xl ${pad} flex flex-col items-center justify-center text-center relative select-none">
+                            <span class="gif-chip absolute top-2 left-2">NEON</span>
+                            <div class="${animCls} flex flex-col items-center justify-center">
+                                <div class="${iconSize} mb-1">${safeIcon}</div>
+                                <div class="font-display font-black ${textSize} text-cyan-300 neon-text leading-tight ${dirCls}">${safeText}</div>
+                            </div>
+                        </div>`;
+
+                case 'comic':
+                    return `
+                        <div class="${t.bg} ${t.text} border-[3px] border-slate-900 rounded-2xl ${pad} flex flex-col items-center justify-center text-center relative select-none" style="box-shadow: 4px 4px 0 #0f172a;">
+                            <div class="${animCls} bg-white border-[2.5px] border-slate-900 rounded-2xl px-3 py-2 shadow-sm">
+                                <div class="${iconSize} mb-0.5">${safeIcon}</div>
+                                <div class="font-display font-black ${textSize} text-slate-900 leading-tight ${dirCls}">${safeText}</div>
+                            </div>
+                        </div>`;
+
+                case 'warning':
+                    return `
+                        <div class="bg-amber-50 border-2 border-amber-500 rounded-2xl overflow-hidden flex flex-col justify-between shadow-md select-none w-full ${isLarge ? 'min-h-[260px] sm:min-h-[300px]' : 'min-h-[145px] sm:min-h-[158px]'}">
+                            <div class="caution-tape h-3 w-full"></div>
+                            <div class="${animCls} flex-1 flex flex-col items-center justify-center p-3 text-center">
+                                <div class="${iconSize} mb-1">${safeIcon}</div>
+                                <div class="font-display font-black ${textSize} text-slate-900 leading-tight ${dirCls}">${safeText}</div>
+                            </div>
+                            <div class="caution-tape h-3 w-full"></div>
+                        </div>`;
+
+                case 'receipt':
+                default:
+                    return `
+                        <div class="receipt-card border border-dashed border-gray-400 rounded-xl ${pad} flex flex-col justify-between text-center font-mono select-none">
+                            <div class="text-[9px] text-gray-500 border-b border-dashed border-gray-300 pb-1">*** ${badgeText} ***</div>
+                            <div class="${animCls} my-auto py-2">
+                                <div class="${iconSize} mb-1">${safeIcon}</div>
+                                <div class="font-display font-black ${textSize} text-slate-900 leading-tight ${dirCls}">${safeText}</div>
+                            </div>
+                            <div class="text-[9px] text-gray-400 border-t border-dashed border-gray-300 pt-1">|||| ||| || ||||</div>
+                        </div>`;
+            }
+        }
+
+        function escapeHTML(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        /* =========================================================
+           רינדור שורות הסינון והגריד הראשי
+           ========================================================= */
+        function renderFilterChips() {
+            const container = document.getElementById('filterChips');
+            container.innerHTML = '';
+
+            FILTER_CHIPS.forEach(chip => {
+                const isActive = currentFilter === chip.id;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => selectFilter(chip.id);
+
+                let extra = '';
+                if (chip.id === 'favorites' && favorites.size > 0) extra = ` (${favorites.size})`;
+                if (chip.id === 'mine' && customStickers.length > 0) extra = ` (${customStickers.length})`;
+
+                btn.className = `px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 border ${
+                    isActive
+                        ? 'bg-[#008069] text-white border-[#008069] shadow-sm'
+                        : 'bg-gray-50 hover:bg-gray-100 text-gray-700 border-gray-200'
+                }`;
+                btn.innerHTML = `${chip.icon ? `<span>${chip.icon}</span>` : ''}<span>${chip.name}${extra}</span>`;
+                container.appendChild(btn);
+            });
+
+            const langContainer = document.getElementById('langChips');
+            langContainer.innerHTML = '';
+            LANG_CHIPS.forEach(chip => {
+                const isActive = currentLang === chip.id;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => selectLang(chip.id);
+                btn.className = `px-3 py-1 rounded-full text-[11px] sm:text-xs font-bold whitespace-nowrap transition flex items-center gap-1 border ${
+                    isActive
+                        ? 'bg-[#0b141a] text-white border-[#0b141a] shadow-sm'
+                        : 'bg-white hover:bg-gray-100 text-gray-600 border-gray-200'
+                }`;
+                btn.innerHTML = `<span>${chip.icon}</span><span>${chip.name}</span>`;
+                langContainer.appendChild(btn);
+            });
+        }
+
+        function getFilteredStickers() {
+            return allStickers.filter(s => {
+                const matchFilter =
+                    currentFilter === 'all' ||
+                    (currentFilter === 'mine' && s.isCustom) ||
+                    (currentFilter === 'favorites' && favorites.has(s.id)) ||
+                    s.styleType === currentFilter;
+
+                if (!matchFilter) return false;
+
+                const matchLang =
+                    currentLang === 'all' ||
+                    s.lang === 'all' ||
+                    s.lang === currentLang;
+
+                if (!matchLang) return false;
+                if (!searchQuery) return true;
+
+                return (
+                    (s.text && s.text.toLowerCase().includes(searchQuery)) ||
+                    (s.keywords && s.keywords.toLowerCase().includes(searchQuery)) ||
+                    (s.badge && s.badge.toLowerCase().includes(searchQuery)) ||
+                    (s.template && s.template.toLowerCase().includes(searchQuery)) ||
+                    (s.icon && s.icon.includes(searchQuery))
+                );
+            });
+        }
+
+        function renderStickers() {
+            const grid = document.getElementById('stickerGrid');
+            const emptyState = document.getElementById('emptyState');
+            const loadMoreWrap = document.getElementById('loadMoreWrap');
+            const loadMoreText = document.getElementById('loadMoreText');
+            const visibleBadge = document.getElementById('visibleCountBadge');
+            const totalLabel = document.getElementById('totalCountLabel');
+
+            totalLabel.textContent = `${allStickers.length.toLocaleString()} מדבקות ייחודיות • דמויות, כיתוב ו-GIF`;
+
+            const filtered = getFilteredStickers();
+            visibleBadge.textContent = `${filtered.length.toLocaleString()} תוצאות`;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                emptyState.classList.add('flex');
+                loadMoreWrap.classList.add('hidden');
+                loadMoreWrap.classList.remove('flex');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            emptyState.classList.remove('flex');
+
+            const slice = filtered.slice(0, displayedCount);
+            grid.innerHTML = '';
+
+            slice.forEach(s => {
+                const isFav = favorites.has(s.id);
+                const slot = document.createElement('div');
+                slot.className = 'sticker-slot relative group bg-white/65 hover:bg-white/95 rounded-2xl p-2 border border-white/80 shadow-sm hover:shadow-md flex items-center justify-center min-h-[168px] sm:min-h-[182px] cursor-pointer';
+                slot.onclick = () => openModal(s.id);
+
+                slot.innerHTML = `
+                    <div class="w-full h-full flex items-center justify-center">
+                        ${renderStickerHTML(s, false)}
+                    </div>
+                    <button
+                        type="button"
+                        onclick="event.stopPropagation(); toggleFavorite('${s.id}');"
+                        class="absolute top-2 right-2 w-7 h-7 rounded-full flex items-center justify-center text-xs shadow-sm transition ${isFav ? 'bg-amber-400 text-white opacity-100' : 'bg-white/90 text-gray-400 hover:text-amber-500 opacity-0 group-hover:opacity-100 sm:opacity-75'}"
+                        title="מועדפים"
+                    >${isFav ? '★' : '☆'}</button>
+                    <button
+                        type="button"
+                        onclick="event.stopPropagation(); quickShare('${s.id}');"
+                        class="absolute bottom-2 left-2 w-7 h-7 rounded-full bg-[#25d366] text-[#0b141a] flex items-center justify-center text-xs shadow-sm opacity-0 group-hover:opacity-100 transition hover:scale-110"
+                        title="שלח לווצאפ"
+                    >📲</button>
+                `;
+                grid.appendChild(slot);
+            });
+
+            if (filtered.length > displayedCount) {
+                const remaining = filtered.length - displayedCount;
+                loadMoreText.textContent = `טען עוד מדבקות (${Math.min(PAGE_SIZE, remaining)} מתוך ${remaining} שנותרו)`;
+                loadMoreWrap.classList.remove('hidden');
+                loadMoreWrap.classList.add('flex');
+            } else {
+                loadMoreWrap.classList.add('hidden');
+                loadMoreWrap.classList.remove('flex');
+            }
+        }
+
+        function selectFilter(id) {
+            currentFilter = id;
+            displayedCount = PAGE_SIZE;
+            renderFilterChips();
+            renderStickers();
+        }
+
+        function selectLang(lang) {
+            currentLang = lang;
+            displayedCount = PAGE_SIZE;
+            renderFilterChips();
+            renderStickers();
+        }
+
+        function handleSearch(val) {
+            searchQuery = val.trim().toLowerCase();
+            displayedCount = PAGE_SIZE;
+            document.getElementById('clearSearchBtn').classList.toggle('hidden', !searchQuery);
+            renderStickers();
+        }
+
+        function clearSearch() {
+            document.getElementById('searchInput').value = '';
+            handleSearch('');
+        }
+
+        function resetFilters() {
+            currentFilter = 'all';
+            currentLang = 'all';
+            clearSearch();
+            renderFilterChips();
+            renderStickers();
+        }
+
+        function loadMoreStickers() {
+            displayedCount += PAGE_SIZE;
+            renderStickers();
+        }
+
+        /* =========================================================
+           מועדפים והודעת טוסט
+           ========================================================= */
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('hidden'), 2400);
+        }
+
+        function toggleFavorite(id) {
+            if (favorites.has(id)) {
+                favorites.delete(id);
+                showToast('הוסר מהמועדפים');
+            } else {
+                favorites.add(id);
+                showToast('נוסף למועדפים ⭐');
+            }
+            try {
+                localStorage.setItem('ws_irl_favs_v4', JSON.stringify([...favorites]));
+            } catch (e) {}
+            renderFilterChips();
+            renderStickers();
+            if (currentModalSticker && currentModalSticker.id === id) {
+                updateModalFavBtn();
+            }
+        }
+
+        /* =========================================================
+           מודאל מסך מלא
+           ========================================================= */
+        function openModal(id) {
+            const s = allStickers.find(item => item.id === id);
+            if (!s) return;
+            currentModalSticker = s;
+
+            document.getElementById('modalStage').innerHTML = renderStickerHTML(s, true);
+            const typeName = s.styleType === 'character' ? 'דמות SVG בלי כיתוב' : s.styleType === 'text_only' ? 'רק כיתוב' : `כרטיס GIF (${s.template || 'מעוצב'})`;
+            document.getElementById('modalBadge').textContent = typeName;
+            document.getElementById('modalCaption').textContent = s.styleType === 'character' ? `${s.text}` : '';
+            document.getElementById('modalDeleteBtn').classList.toggle('hidden', !s.isCustom);
+            updateModalFavBtn();
+
+            const modal = document.getElementById('modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function updateModalFavBtn() {
+            if (!currentModalSticker) return;
+            const isFav = favorites.has(currentModalSticker.id);
+            document.getElementById('modalFavBtn').textContent = isFav ? '★ שמור במועדפים' : '⭐ הוסף למועדפים';
+        }
+
+        function toggleCurrentModalFav() {
+            if (!currentModalSticker) return;
+            toggleFavorite(currentModalSticker.id);
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function openRandomSticker() {
+            const pool = getFilteredStickers();
+            const list = pool.length > 0 ? pool : allStickers;
+            if (list.length === 0) return;
+            const random = list[Math.floor(Math.random() * list.length)];
+            openModal(random.id);
+        }
+
+        function deleteCurrentCustomSticker() {
+            if (!currentModalSticker || !currentModalSticker.isCustom) return;
+            customStickers = customStickers.filter(item => item.id !== currentModalSticker.id);
+            try {
+                localStorage.setItem('ws_irl_custom_v4', JSON.stringify(customStickers));
+            } catch (e) {}
+            buildStickerDatabase();
+            closeModal();
+            renderFilterChips();
+            renderStickers();
+            showToast('המדבקה נמחקה');
+        }
+
+        /* =========================================================
+           ייצוא מדבקה שקופה בגודל 512×512 PNG לווצאפ ושיתוף
+           ========================================================= */
+        function renderStickerToCanvasBlob(s) {
+            return new Promise((resolve, reject) => {
+                const size = 512;
+                const canvas = document.createElement('canvas');
+                canvas.width = size;
+                canvas.height = size;
+                const ctx = canvas.getContext('2d');
+                ctx.clearRect(0, 0, size, size);
+
+                // 1. דמות SVG
+                if (s.styleType === 'character') {
+                    const tmp = document.createElement('div');
+                    tmp.innerHTML = generateCharacterSVG(s.species, s.mood, s.accessory, s.charColor || '#fde047', false);
+                    const svgEl = tmp.querySelector('svg');
+                    if (!svgEl) return reject(new Error('No SVG'));
+                    svgEl.setAttribute('width', '460');
+                    svgEl.setAttribute('height', '460');
+                    const svgStr = new XMLSerializer().serializeToString(svgEl);
+                    const img = new Image();
+                    img.onload = () => {
+                        if (s.whiteOutline !== false) {
+                            ctx.shadowColor = '#ffffff';
+                            ctx.shadowBlur = 14;
+                        }
+                        ctx.drawImage(img, 26, 26, 460, 460);
+                        ctx.shadowBlur = 0;
+                        canvas.toBlob(b => resolve(b), 'image/png');
+                    };
+                    img.onerror = reject;
+                    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgStr);
+                    return;
+                }
+
+                // 2. רק כיתוב עם קו מתאר לבן
+                if (s.styleType === 'text_only') {
+                    ctx.textAlign = 'center';
+                    ctx.textBaseline = 'middle';
+                    ctx.direction = s.lang === 'en' ? 'ltr' : 'rtl';
+                    ctx.font = '900 72px Fredoka, Rubik, Heebo, sans-serif';
+                    ctx.lineJoin = 'round';
+                    ctx.lineWidth = 22;
+                    ctx.strokeStyle = '#ffffff';
+                    const words = String(s.text || '').split(' ');
+                    const lines = wrapLines(ctx, words, 430);
+                    const startY = size / 2 - ((lines.length - 1) * 82) / 2;
+                    lines.forEach((line, i) => {
+                        const y = startY + i * 82;
+                        if (s.whiteOutline !== false) ctx.strokeText(line, size / 2, y);
+                        ctx.fillStyle = s.textColor || '#e11d48';
+                        ctx.fillText(line, size / 2, y);
+                    });
+                    canvas.toBlob(b => resolve(b), 'image/png');
+                    return;
+                }
+
+                // 3. כרטיס GIF מעוצב
+                const t = THEMES[s.theme] || THEMES.whatsapp;
+                roundRect(ctx, 28, 72, 456, 368, 44);
+                ctx.fillStyle = s.template === 'neon' ? '#0b1020' : s.template === 'news' ? '#0f172a' : s.template === 'terminal' ? '#020617' : t.hexBg;
+                ctx.fill();
+                ctx.lineWidth = 10;
+                ctx.strokeStyle = s.template === 'neon' ? '#22d3ee' : s.template === 'news' ? '#dc2626' : s.template === 'stamp' ? '#e11d48' : t.hexBorder;
+                ctx.stroke();
+
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.font = '96px sans-serif';
+                ctx.fillText(s.icon || '✨', size / 2, 185);
+
+                ctx.direction = s.lang === 'en' ? 'ltr' : 'rtl';
+                ctx.font = '900 44px Fredoka, Rubik, Heebo, sans-serif';
+                ctx.fillStyle = (s.template === 'neon' || s.template === 'news' || s.template === 'terminal') ? '#ffffff' : t.hexText;
+                const lines = wrapLines(ctx, String(s.text || '').split(' '), 390);
+                const startY = 305 - ((lines.length - 1) * 54) / 2;
+                lines.forEach((line, i) => ctx.fillText(line, size / 2, startY + i * 54));
+
+                canvas.toBlob(b => resolve(b), 'image/png');
+            });
+        }
+
+        function roundRect(ctx, x, y, w, h, r) {
+            ctx.beginPath();
+            ctx.moveTo(x + r, y);
+            ctx.arcTo(x + w, y, x + w, y + h, r);
+            ctx.arcTo(x + w, y + h, x, y + h, r);
+            ctx.arcTo(x, y + h, x, y, r);
+            ctx.arcTo(x, y, x + w, y, r);
+            ctx.closePath();
+        }
+
+        function wrapLines(ctx, words, maxWidth) {
+            const lines = [];
+            let current = '';
+            words.forEach(word => {
+                const test = current ? `${current} ${word}` : word;
+                if (ctx.measureText(test).width > maxWidth && current) {
+                    lines.push(current);
+                    current = word;
+                } else {
+                    current = test;
+                }
+            });
+            if (current) lines.push(current);
+            return lines.slice(0, 4);
+        }
+
+        async function downloadStickerForWhatsApp() {
+            if (!currentModalSticker) return;
+            try {
+                const blob = await renderStickerToCanvasBlob(currentModalSticker);
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `whatsapp_irl_${currentModalSticker.id}.png`;
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                URL.revokeObjectURL(url);
+                showToast('המדבקה הורדה בגודל 512×512 PNG ✅');
+            } catch (e) {
+                showToast('שגיאה בייצוא המדבקה');
+            }
+        }
+
+        async function shareStickerToWhatsApp() {
+            if (!currentModalSticker) return;
+            await shareStickerObject(currentModalSticker);
+        }
+
+        async function quickShare(id) {
+            const s = allStickers.find(item => item.id === id);
+            if (!s) return;
+            await shareStickerObject(s);
+        }
+
+        async function shareStickerObject(s) {
+            const text = `${s.icon ? s.icon + ' ' : ''}${s.text || 'מדבקה מ-WhatsApp IRL'}`;
+            try {
+                const blob = await renderStickerToCanvasBlob(s);
+                const file = new File([blob], `sticker_${s.id}.png`, { type: 'image/png' });
+                if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                    await navigator.share({ files: [file], title: 'WhatsApp IRL', text });
+                    return;
+                }
+            } catch (e) {}
+            const waUrl = `https://wa.me/?text=${encodeURIComponent(text)}`;
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        /* =========================================================
+           סטודיו ליצירת מדבקות אישיות
+           ========================================================= */
+        function initCreatorSelects() {
+            const fillSelect = (id, list, valKey, labelKey) => {
+                const el = document.getElementById(id);
+                el.innerHTML = list.map(item => `<option value="${item[valKey]}">${item[labelKey]}</option>`).join('');
+            };
+            fillSelect('customSpecies', CHAR_SPECIES, 'id', 'name');
+            fillSelect('customMood', CHAR_MOODS, 'id', 'name');
+            fillSelect('customAccessory', CHAR_ACCESSORIES, 'id', 'name');
+            fillSelect('customCharColor', CHAR_COLORS, 'hex', 'name');
+
+            const themeEl = document.getElementById('customTheme');
+            themeEl.innerHTML = THEME_KEYS.map(k => `<option value="${k}">${THEMES[k].name}</option>`).join('');
+
+            const fontEl = document.getElementById('customFont');
+            if (fontEl) {
+                fontEl.innerHTML = [...HE_FONTS, ...EN_FONTS].map(f => `<option value="${f.id}">${f.label}</option>`).join('');
+            }
+            const styleEl = document.getElementById('customTextStyle');
+            if (styleEl) {
+                styleEl.innerHTML = TEXT_STYLES.map(st => `<option value="${st.id}">${st.name}</option>`).join('');
+            }
+        }
+
+        function setCreatorMode(mode) {
+            creatorMode = mode;
+            document.querySelectorAll('.creator-mode-btn').forEach(btn => {
+                const active = btn.dataset.mode === mode;
+                btn.className = `creator-mode-btn py-1.5 rounded-lg text-xs font-bold transition ${active ? 'bg-white text-[#008069] shadow-sm' : 'text-gray-600'}`;
+            });
+            document.getElementById('creatorCharFields').classList.toggle('hidden', mode !== 'character');
+            document.getElementById('creatorTextFields').classList.toggle('hidden', mode === 'character');
+            document.getElementById('creatorGifOnlyFields').classList.toggle('hidden', mode !== 'gif');
+            document.getElementById('creatorTextColorWrap').classList.toggle('hidden', mode !== 'text_only');
+            document.getElementById('creatorFontWrap').classList.toggle('hidden', mode !== 'text_only');
+            document.getElementById('creatorTextStyleWrap').classList.toggle('hidden', mode !== 'text_only');
+            document.getElementById('creatorThemeWrap').classList.toggle('hidden', mode !== 'gif');
+            updateCreatorPreview();
+        }
+
+        function getCreatorDraft() {
+            const anim = document.getElementById('customAnim').value;
+            const whiteOutline = document.getElementById('customWhiteOutline').checked;
+            if (creatorMode === 'character') {
+                const sp = document.getElementById('customSpecies').value;
+                const md = document.getElementById('customMood').value;
+                const acc = document.getElementById('customAccessory').value;
+                const col = document.getElementById('customCharColor').value;
+                const spObj = CHAR_SPECIES.find(x => x.id === sp) || CHAR_SPECIES[0];
+                const mdObj = CHAR_MOODS.find(x => x.id === md) || CHAR_MOODS[0];
+                return {
+                    id: `custom_${Date.now()}`,
+                    styleType: 'character',
+                    lang: 'all',
+                    species: sp,
+                    mood: md,
+                    accessory: acc,
+                    charColor: col,
+                    whiteOutline,
+                    anim,
+                    text: `${spObj.name} ${mdObj.name}`,
+                    keywords: `${spObj.name} ${mdObj.name} אישית שלי`,
+                    isCustom: true
+                };
+            }
+            const text = document.getElementById('customText').value.trim() || 'מדבקה שלי';
+            const isEnglish = /^[A-Za-z0-9\s!?.,'"-]+$/.test(text);
+            if (creatorMode === 'text_only') {
+                return {
+                    id: `custom_${Date.now()}`,
+                    styleType: 'text_only',
+                    lang: isEnglish ? 'en' : 'he',
+                    text,
+                    textColor: document.getElementById('customTextColor').value,
+                    fontFamily: document.getElementById('customFont').value || 'Rubik',
+                    textStyle: document.getElementById('customTextStyle').value || 'double_outline',
+                    tilt: 0,
+                    whiteOutline,
+                    anim,
+                    keywords: `${text} אישית שלי רק כיתוב`,
+                    isCustom: true
+                };
+            }
+            return {
+                id: `custom_${Date.now()}`,
+                styleType: 'gif',
+                lang: isEnglish ? 'en' : 'he',
+                text,
+                badge: 'אישי',
+                icon: document.getElementById('customIcon').value.trim() || '✨',
+                template: document.getElementById('customTemplate').value,
+                theme: document.getElementById('customTheme').value,
+                percent: Math.floor(Math.random() * 90) + 5,
+                anim,
+                keywords: `${text} אישית שלי gif`,
+                isCustom: true
+            };
+        }
+
+        function updateCreatorPreview() {
+            const draft = getCreatorDraft();
+            document.getElementById('creatorPreview').innerHTML = renderStickerHTML(draft, false);
+        }
+
+        function randomizeCreator() {
+            document.getElementById('customAnim').value = ANIMS[Math.floor(Math.random() * ANIMS.length)];
+            if (creatorMode === 'character') {
+                document.getElementById('customSpecies').selectedIndex = Math.floor(Math.random() * CHAR_SPECIES.length);
+                document.getElementById('customMood').selectedIndex = Math.floor(Math.random() * CHAR_MOODS.length);
+                document.getElementById('customAccessory').selectedIndex = Math.floor(Math.random() * CHAR_ACCESSORIES.length);
+                document.getElementById('customCharColor').selectedIndex = Math.floor(Math.random() * CHAR_COLORS.length);
+            } else if (creatorMode === 'text_only') {
+                document.getElementById('customTextColor').value = TEXT_ONLY_COLORS[Math.floor(Math.random() * TEXT_ONLY_COLORS.length)];
+                const fontEl = document.getElementById('customFont');
+                if (fontEl) fontEl.selectedIndex = Math.floor(Math.random() * fontEl.options.length);
+                const styleEl = document.getElementById('customTextStyle');
+                if (styleEl) styleEl.selectedIndex = Math.floor(Math.random() * styleEl.options.length);
+            } else {
+                document.getElementById('customTemplate').selectedIndex = Math.floor(Math.random() * TEMPLATES.length);
+                document.getElementById('customTheme').selectedIndex = Math.floor(Math.random() * THEME_KEYS.length);
+            }
+            updateCreatorPreview();
+        }
+
+        function openCreator() {
+            const modal = document.getElementById('creatorModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            updateCreatorPreview();
+        }
+
+        function closeCreator() {
+            const modal = document.getElementById('creatorModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function saveCustomSticker() {
+            const draft = getCreatorDraft();
+            customStickers.unshift(draft);
+            try {
+                localStorage.setItem('ws_irl_custom_v4', JSON.stringify(customStickers));
+            } catch (e) {}
+            buildStickerDatabase();
+            closeCreator();
+            currentFilter = 'mine';
+            currentLang = 'all';
+            displayedCount = PAGE_SIZE;
+            renderFilterChips();
+            renderStickers();
+            showToast('המדבקה נשמרה בלשונית "שלי" 🎉');
+        }
+
+        /* =========================================================
+           אתחול ראשי ו-PWA
+           ========================================================= */
+        function initApp() {
+            initCreatorSelects();
+            buildStickerDatabase();
+            renderFilterChips();
+            renderStickers();
+            updateCreatorPreview();
+
+            // סגירת מודאלים במקש ESC
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeModal();
+                    closeCreator();
+                }
+            });
+        }
+
+        window.addEventListener('DOMContentLoaded', initApp);
+
+        // רישום Service Worker להתקנת PWA ועבודה אופליין
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js').catch(() => {});
+            });
+        }
+
+        // כפתור התקנה אוטומטי ל-PWA
+        let deferredPrompt = null;
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            const btn = document.getElementById('installBtn');
+            if (btn) {
+                btn.classList.remove('hidden');
+                btn.classList.add('flex');
+            }
+        });
+
+        async function installPWA() {
+            if (!deferredPrompt) return;
+            deferredPrompt.prompt();
+            const { outcome } = await deferredPrompt.userChoice;
+            if (outcome === 'accepted') {
+                const btn = document.getElementById('installBtn');
+                if (btn) {
+                    btn.classList.add('hidden');
+                    btn.classList.remove('flex');
+                }
+            }
+            deferredPrompt = null;
+        }
+
+        window.addEventListener('appinstalled', () => {
+            const btn = document.getElementById('installBtn');
+            if (btn) {
+                btn.classList.add('hidden');
+                btn.classList.remove('flex');
+            }
+            showToast('האפליקציה הותקנה בהצלחה! 🎉');
+        });
+    </script>
+</body>
+</html>
